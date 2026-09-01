@@ -7,7 +7,7 @@ This repository contains the source code used to generate Nucleotide Transformer
 The analysis consists of two main stages:
 
 1. **NTv3 embedding generation** — reference and alternate genomic sequences are generated for each variant using the hg38 human genome assembly. NTv3 embeddings are then extracted at the variant position.
-2. **Model training and evaluation** — the difference between the alternate and reference embeddings is calculated (ΔEmbed = ALT − REF) and used as input to an ANN classifier. Model performance is assessed using stratified 10-fold cross-validation on the training dataset, followed by evaluation on predefined validation and blind test datasets.
+2. **Model training and evaluation** — the difference between the alternate and reference embeddings is calculated (ΔEmbed = REF − ALT) and used as input to an ANN classifier. Model performance is assessed using stratified 10-fold cross-validation on the training dataset, followed by evaluation on predefined validation and blind test datasets.
 
 ---
 
