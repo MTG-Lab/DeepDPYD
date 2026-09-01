@@ -1,0 +1,2638 @@
+Source,POS,REF,ALT,Label,Dataset
+PMID:24647007,97397224,C,T,1,Test
+PMID:28347776,97696806,A,G,1,Test
+PMID:24647007,97057448,G,A,1,Test
+PMID:38709992,97699370,C,A,1,Test
+PMID:28481884,97078076,A,G,0,Test
+PMID:34959317,97234970,A,C,1,Test
+PMID:28481884,97078208,C,T,0,Test
+PMID:28481884,97078196,G,A,0,Test
+PMID:28481884,97077914,T,C,0,Test
+PMID:28481884,97720673,T,C,0,Test
+PMID:28481884,97720166,A,T,0,Test
+PMID:28481884,97720168,A,T,0,Test
+PMID:28481884,97921399,A,C,0,Test
+PMID:28715540,97335751,A,G,1,Test
+PMID:24647007,97402157,C,A,0,Test
+PMID:28481884,97720144,T,C,0,Test
+"PMID:24647007, PMID:34959317",97073844,G,A,1,Test
+PMID:24647007,97515815,C,T,1,Test
+PMID:34959317,97721734,C,T,1,Test
+"PMID: 23588312, PMID:41901303",97573881,C,T,0,Test
+"PMID:14635116, PMID:11156223, PMID:20819423",97699535,T,C,1,Test
+PMID:27122156,97082391,T,A,1,Test
+"PMID:11156223, PMID:26794347, PMID:19473056",97305364,C,T,1,Test
+"PMCID:PMC2955237, PMID:41259730",97573863,C,T,1,Test
+PMID:19530960,97593438,A,G,1,Test
+PMID:41901303,97883263,C,T,1,Test
+PMID:22310351,97507696,C,A,0,Test
+"PMID:32923881, PMID:39576955",97691775,C,T,1,Test
+PMID: 28481884,97549609,G,A,1,Test
+"PMID:34959317, PMID:36172669",97515687,G,A,1,Test
+"PreventionGenetics, part of Exact Sciences Accession: SCV000302304.1, Breakthrough Genomics Accession: SCV005281618.1",97721492,C,T,0,Validation
+"PMID: 24648345, PMID: 17121937, PMID: 12562666",97883353,G,A,1,Test
+"PMID: 39113696, PMID: 30349988, PMID: 27727460, PMID: 26651493, PMID: 11988088, PMID: 11783493",97740456,G,A,1,Test
+"PMID: 23781135, PMID: 23335937, PMID: 17046731",97721529,A,T,1,Test
+PMID: 26804652,97515785,G,A,1,Test
+PMID: 32619063,97450101,C,T,1,Test
+"PMID: 29065426, PMID: 28481884, PMID: 26099996. PMID: 24923815, PMID: 21498394",97450068,A,G,0,Test
+"PMID: 19473056, PMID: 19288105, PMID: 18299612",97679170,T,C,1,Test
+"PMID: 28395758, PMID: 28427087, PMID: 28481884, PMID: 28745575, PMID: 29065426, PMID: 30114658, PMID:39065653",97515865,C,T,0,Test
+PMID:36172669,97515686,T,C,1,Test
+PMID:26794347,97450059,G,A,0,Test
+PMID:41758686,97828265,C,T,1,Test
+PMID:41758686,97450207,A,G,1,Test
+"PMID:41758686, PMID:19473056",97828160,T,C,1,Test
+PMID:41758686,97740439,G,C,1,Test
+"PMID:19530960, PMCID:PMC3821392, PMID:21498394",97573985,A,G,0,Test
+PMID:39703399,97930158,T,A,0,Test
+PMID:39148102,97515796,G,A,1,Test
+"PMCID:PMC11628428, PMID:17848752",97883329,A,G,1,Test
+PubMed: 17121937‚ 19530960‚ 19795123‚ 23736036‚ 24923815‚ 25381393‚ 26099996‚ 26265035‚ 26603945‚ 26794347‚ 28427087‚ 30485432‚ 30858516,97515787,A,C,1,Test
+PMID:20819423,97691776,G,A,0,Test
+PMID:18299612,97699408,C,T,0,Test
+"PMCID:PMC5421769, PMID:22490566",97078702,A,G,0,Test
+PMID:22310351,97886497,A,T,0,Test
+PMID:24923815,97699399,T,C,0,Test
+"PMID:24037119, PMID:41758686, PMID:24388031",97699474,T,C,1,Test
+PMID:41901303,97828129,A,C,1,Test
+PMID:19530960,97699212,C,T,1,Test
+"PMID:26794347, PMID: 24648345",97098598,C,T,0,Test
+PMID:17417073,97450190,G,A,1,Test
+"PMID:37781702, PMID:41259730",97579893,G,C,1,Test
+"PubMed: 17000685‚ 17203168‚ 19104657‚ 19530960‚ 19795123‚ 20507294‚ 20819423‚ 21498394‚ 23585145‚ 23603345‚ 23736036‚ 23930673‚ 24167597‚ 24590654‚ 24647007‚ 24923815‚ 26603945‚ 27454530‚ 27738344‚ 27864592‚ 28481884‚ 28950804‚ 29065426‚ 29998006‚ 30114658‚ 30485432‚ 30723313‚ 31382864, 11350878",97450058,C,T,1,Test
+"PMID: 30510603, PMID: 28024938",97082394,A,G,1,Test
+"Baylor Genetics, SCV004194113.1",97306265,C,T,1,Validation
+"Baylor Genetics, SCV004194151.1",97382432,G,T,1,Validation
+"Baylor Genetics, SCV004194124.1",97306291,C,A,1,Validation
+"From Baylor Genetics, SCV004194101.1",97306298,C,A,1,Validation
+"Baylor Genetics, SCV004194141.1",97306299,T,C,1,Validation
+"Counsyl, SCV000486355.3",97373560,C,G,1,Validation
+"Counsyl, SCV000486044.3",97450133,C,A,1,Validation
+" Counsyl, SCV000793500.2 |Genome-Nilou Lab, SCV004049543.1",97549544,G,T,0,Validation
+"Genome-Nilou Lab, SCV004049538.1",97515765,T,A,0,Validation
+"Baylor Genetics, SCV004194095.1",97515891,G,C,1,Validation
+"Baylor Genetics, SCV004194147.1",97515942,C,G,1,Validation
+"Baylor Genetics, SCV004194115.1",97515943,T,C,1,Validation
+" Illumina Laboratory Services, Illumina, SCV000359597.3 |Fulgent Genetics, Fulgent Genetics, SCV002798805.1 |Genome-Nilou Lab, SCV004049542.1",97515952,C,T,0,Validation
+"Baylor Genetics, SCV004194152.1",97549582,C,T,1,Validation
+"Counsyl, SCV000486790.3",97549559,C,T,1,Validation
+"Revvity Omics, Revvity, SCV006321723.1",97306176,C,T,1,Validation
+"Baylor Genetics, SCV005060244.1",97515763,C,T,1,Validation
+"Genome-Nilou Lab, SCV004049527.1",97305381,A,G,0,Validation
+"Baylor Genetics, SCV004194111.1",97305258,C,T,1,Validation
+"Genome-Nilou Lab, SCV004049544.1",97549590,T,C,0,Validation
+"Illumina Laboratory Services, Illumina, SCV000359575.3",97078403,C,T,0,Validation
+"Baylor Genetics, SCV004194140.1",97082329,C,G,1,Validation
+"Baylor Genetics, SCV005060240.1",97082449,G,A,1,Validation
+"GeneDx, SCV000582450.5 | Baylor Genetics, SCV004194079.1",97082471,C,T,1,Validation
+"Baylor Genetics, SCV004194082.2",97098488,C,T,1,Validation
+"PMID: 29778030, PMID: 25087612",97305283,G,A,1,Validation
+"Counsyl, SCV000789534.2",97098533,T,A,1,Validation
+"Baylor Genetics, SCV004194088.1",97098581,C,A,1,Validation
+"Baylor Genetics, SCV004194137.2",97098602,G,A,1,Validation
+"PMID: 29152729, PMID: 9254861",97098605,C,A,1,Validation
+"Counsyl, SCV000486740.3 | Fulgent Genetics, SCV000894210.1 | Genome-Nilou Lab, SCV004049521.1 | Baylor Genetics, SCV004194131.1",97193068,C,T,1,Validation
+" Counsyl, SCV000487019.3 | Baylor Genetics, SCV004194100.1",97193137,G,A,1,Validation
+"Baylor Genetics, SCV005060232.1",97193201,G,T,1,Validation
+"Baylor Genetics, SCV004194102.1",97234851,C,G,1,Validation
+"Baylor Genetics, SCV005060247.1",97234854,G,A,1,Validation
+"Counsyl, SCV000486361.3",97098575,T,A,1,Validation
+"Baylor Genetics, SCV005060227.1",97549592,G,A,1,Validation
+"Baylor Genetics, SCV004194136.1",97679174,G,T,1,Validation
+"Illumina Laboratory Services, Illumina, SCV001258990.1 |Genome-Nilou Lab, SCV004049547.1",97549713,G,A,0,Validation
+" Baylor Genetics, SCV004194074.2 | Myriad Genetics, Inc., SCV006322842.1 | Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV007586054.1",97699430,T,G,1,Validation
+"MVZ Martinsried, Medicover Genetics, SCV004014761.1",97699523,G,A,1,Validation
+"Baylor Genetics, SCV004194149.2",97699548,C,T,1,Validation
+"Baylor Genetics, SCV004194108.1",97699549,T,C,1,Validation
+"Counsyl, SCV000486185.3",97721509,C,A,1,Validation
+"Counsyl, SCV000485520.3",97721672,C,G,1,Validation
+"Department of Genetics, Suzhou Beikang Medical Laboratory, SCV005387816.1",97740390,A,G,1,Validation
+"Counsyl, SCV000794706.2 | Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV002555699.1 | Genome-Nilou Lab, SCV004049898.1",97828113,C,A,1,Validation
+"Counsyl, SCV000486029.3 | Fulgent Genetics, SCV000894213.1 |Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV000917303.2 | Genome-Nilou Lab, SCV004049899.1 | Baylor Genetics, SCV004194075.1 | Genetics and Genomic Medicine Centre, NeuroGen Healthcare, SCV005873751.2",97828139,G,A,1,Validation
+" Baylor Genetics, SCV004194106.1 | Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV005726705.1",97828142,C,A,1,Validation
+"Baylor Genetics, SCV001528173.1",97828198,T,G,1,Validation
+"Counsyl, SCV000485604.3",97883262,A,T,1,Validation
+"Baylor Genetics, SCV004194142.1",97883319,G,T,1,Validation
+"Counsyl, SCV000789924.2",97883369,G,T,0,Validation
+"Counsyl, SCV000485809.4 | Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV001362330.3 | Genome-Nilou Lab, SCV004049902.1",97920920,C,T,1,Validation
+"Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV003934285.2",97920922,T,G,1,Validation
+"Baylor Genetics, SCV005060233.1",97549676,G,A,1,Validation
+"Baylor Genetics, SCV005060249.1",97699409,G,A,1,Validation
+"Women's Health and Genetics/Laboratory Corporation of America, LabCorp, SCV000917304.1",97699373,G,A,1,Validation
+"Counsyl, SCV000485521.3",97828115,T,A,1,Validation
+" Counsyl, SCV000486894.3 |Baylor Genetics, SCV004194090.2",97699350,C,T,1,Validation
+"Baylor Genetics, SCV005060230.1",97549745,C,T,1,Validation
+"Baylor Genetics, SCV004194133.2",97549746,T,G,1,Validation
+"Counsyl, SCV000486097.3",97549746,T,C,1,Validation
+"Counsyl, SCV000485522.3, PMID: 15899693",97573759,C,A,1,Validation
+"Department of Genetics, Suzhou Beikang Medical Laboratory, SCV005387815.1",97593217,C,G,1,Validation
+"Baylor Genetics, SCV004194129.1",97593380,G,T,1,Validation
+"Baylor Genetics, SCV004194144.1",97593389,T,C,1,Validation
+"Baylor Genetics, SCV004194128.1",97595057,A,G,1,Validation
+"Baylor Genetics, SCV004194104.1",97573856,C,A,1,Validation
+"Baylor Genetics, SCV004194130.1",97595122,G,A,1,Validation
+"Counsyl, SCV000486078.3",97595167,C,G,1,Validation
+"Baylor Genetics, SCV005060238.1",97679183,C,T,1,Validation
+"Counsyl, SCV000792241.2 | Baylor Genetics, SCV001162932.2",97679184,T,C,1,Validation
+"Counsyl, SCV000486694.3",97691715,A,G,1,Validation
+"Baylor Genetics, SCV004194112.1",97691782,G,A,1,Validation
+PMID: 26804652,97691806,G,A,0,Validation
+" Baylor Genetics, SCV004194135.2 | First Genomix Gene Laboratory, Genetic Diagnostics Department, SCV007594909.1",97699350,C,A,1,Validation
+gnomAD v4.1.0,97925808,C,T,0,Training
+gnomAD v4.1.0,97944319,A,G,0,Training
+gnomAD v4.1.0,97944345,A,G,0,Training
+gnomAD v4.1.0,97945060,C,T,0,Training
+gnomAD v4.1.0,97945175,T,G,0,Training
+gnomAD v4.1.0,97945567,C,T,0,Training
+gnomAD v4.1.0,97946313,G,A,0,Training
+gnomAD v4.1.0,97946365,A,T,0,Training
+gnomAD v4.1.0,97947540,T,C,0,Training
+gnomAD v4.1.0,97949421,A,G,0,Training
+gnomAD v4.1.0,97950601,A,G,0,Training
+gnomAD v4.1.0,97951384,T,C,0,Training
+gnomAD v4.1.0,97951890,G,C,0,Training
+gnomAD v4.1.0,97952411,C,A,0,Training
+gnomAD v4.1.0,97952584,C,T,0,Training
+gnomAD v4.1.0,97944009,C,T,0,Training
+gnomAD v4.1.0,97953131,G,A,0,Training
+gnomAD v4.1.0,97954897,G,C,0,Training
+gnomAD v4.1.0,97955379,T,A,0,Training
+gnomAD v4.1.0,97955821,C,T,0,Training
+gnomAD v4.1.0,97956014,A,T,0,Training
+gnomAD v4.1.0,97956378,A,G,0,Training
+gnomAD v4.1.0,97956409,C,A,0,Training
+gnomAD v4.1.0,97956521,C,T,0,Training
+gnomAD v4.1.0,97957056,A,G,0,Training
+gnomAD v4.1.0,97957216,T,C,0,Training
+gnomAD v4.1.0,97957593,G,A,0,Training
+gnomAD v4.1.0,97958696,G,A,0,Training
+gnomAD v4.1.0,97959918,C,T,0,Training
+gnomAD v4.1.0,97960332,A,G,0,Training
+gnomAD v4.1.0,97960920,G,A,0,Training
+gnomAD v4.1.0,97954146,C,T,0,Training
+gnomAD v4.1.0,97962289,T,A,0,Training
+gnomAD v4.1.0,97943747,C,A,0,Training
+gnomAD v4.1.0,97942166,C,T,0,Training
+gnomAD v4.1.0,97818409,A,G,0,Training
+gnomAD v4.1.0,97818385,T,G,0,Training
+gnomAD v4.1.0,97818298,T,C,0,Training
+gnomAD v4.1.0,97817106,C,T,0,Training
+gnomAD v4.1.0,97814939,A,G,0,Training
+gnomAD v4.1.0,97814936,A,G,0,Training
+gnomAD v4.1.0,97814935,A,G,0,Training
+gnomAD v4.1.0,97814928,G,A,0,Training
+gnomAD v4.1.0,97813703,T,G,0,Training
+gnomAD v4.1.0,97926613,G,A,0,Training
+gnomAD v4.1.0,97927967,C,T,0,Training
+gnomAD v4.1.0,97929308,A,G,0,Training
+gnomAD v4.1.0,97930325,G,T,0,Training
+gnomAD v4.1.0,97930340,G,C,0,Training
+gnomAD v4.1.0,97943082,T,G,0,Training
+gnomAD v4.1.0,97931291,C,T,0,Training
+gnomAD v4.1.0,97933063,G,T,0,Training
+gnomAD v4.1.0,97934159,T,A,0,Training
+gnomAD v4.1.0,97934347,G,T,0,Training
+gnomAD v4.1.0,97934883,T,A,0,Training
+gnomAD v4.1.0,97935319,G,A,0,Training
+gnomAD v4.1.0,97937671,T,G,0,Training
+gnomAD v4.1.0,97937675,T,A,0,Training
+gnomAD v4.1.0,97937676,G,T,0,Training
+gnomAD v4.1.0,97938678,T,C,0,Training
+gnomAD v4.1.0,97939476,C,G,0,Training
+gnomAD v4.1.0,97940300,G,A,0,Training
+gnomAD v4.1.0,97940957,T,A,0,Training
+gnomAD v4.1.0,97941369,A,G,0,Training
+gnomAD v4.1.0,97941811,T,C,0,Training
+gnomAD v4.1.0,97932209,C,T,0,Training
+gnomAD v4.1.0,97819384,T,C,0,Training
+gnomAD v4.1.0,97962350,G,T,0,Training
+gnomAD v4.1.0,97965394,C,A,0,Training
+gnomAD v4.1.0,97979956,T,C,0,Training
+gnomAD v4.1.0,97980274,C,G,0,Training
+gnomAD v4.1.0,97980638,G,C,0,Training
+gnomAD v4.1.0,97981403,G,A,0,Training
+gnomAD v4.1.0,97981742,A,C,0,Training
+gnomAD v4.1.0,97982785,A,G,0,Training
+gnomAD v4.1.0,97983824,C,T,0,Training
+gnomAD v4.1.0,97985116,T,C,0,Training
+gnomAD v4.1.0,97985232,C,T,0,Training
+gnomAD v4.1.0,97985903,A,G,0,Training
+gnomAD v4.1.0,97986513,C,T,0,Training
+gnomAD v4.1.0,97988913,G,T,0,Training
+gnomAD v4.1.0,97990401,G,A,0,Training
+gnomAD v4.1.0,97991087,G,A,0,Training
+gnomAD v4.1.0,97979026,G,A,0,Training
+gnomAD v4.1.0,97991175,C,T,0,Training
+gnomAD v4.1.0,97991747,C,G,0,Training
+gnomAD v4.1.0,97991967,A,T,0,Training
+gnomAD v4.1.0,97993997,G,A,0,Training
+gnomAD v4.1.0,97994550,G,A,0,Training
+CADD - Combined Annotation Dependent Depletion,97079147,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079147,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97079147,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97079148,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079148,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97079148,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97079370,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97079624,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082328,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082328,A,G,1,Training
+gnomAD v4.1.0,97991351,C,A,0,Training
+gnomAD v4.1.0,97962704,C,T,0,Training
+gnomAD v4.1.0,97978437,C,T,0,Training
+gnomAD v4.1.0,97978302,A,G,0,Training
+gnomAD v4.1.0,97965609,A,G,0,Training
+gnomAD v4.1.0,97965763,T,C,0,Training
+gnomAD v4.1.0,97966083,G,A,0,Training
+gnomAD v4.1.0,97966951,T,A,0,Training
+gnomAD v4.1.0,97967270,G,A,0,Training
+gnomAD v4.1.0,97967360,A,G,0,Training
+gnomAD v4.1.0,97967361,T,C,0,Training
+gnomAD v4.1.0,97967979,T,A,0,Training
+gnomAD v4.1.0,97968358,T,C,0,Training
+gnomAD v4.1.0,97969682,A,G,0,Training
+gnomAD v4.1.0,97969988,G,A,0,Training
+gnomAD v4.1.0,97970676,T,G,0,Training
+gnomAD v4.1.0,97970980,C,G,0,Training
+gnomAD v4.1.0,97971018,G,A,0,Training
+gnomAD v4.1.0,97978325,A,G,0,Training
+gnomAD v4.1.0,97972000,T,G,0,Training
+gnomAD v4.1.0,97973144,A,G,0,Training
+gnomAD v4.1.0,97973190,G,A,0,Training
+gnomAD v4.1.0,97973199,T,G,0,Training
+gnomAD v4.1.0,97973201,G,T,0,Training
+gnomAD v4.1.0,97973203,G,T,0,Training
+gnomAD v4.1.0,97974973,C,T,0,Training
+gnomAD v4.1.0,97975300,C,A,0,Training
+gnomAD v4.1.0,97976274,G,A,0,Training
+gnomAD v4.1.0,97976332,T,C,0,Training
+gnomAD v4.1.0,97976752,T,G,0,Training
+gnomAD v4.1.0,97977438,A,T,0,Training
+gnomAD v4.1.0,97977884,T,A,0,Training
+gnomAD v4.1.0,97977905,T,C,0,Training
+gnomAD v4.1.0,97977953,C,T,0,Training
+gnomAD v4.1.0,97972579,A,C,0,Training
+gnomAD v4.1.0,97819764,A,G,0,Training
+gnomAD v4.1.0,97819866,A,G,0,Training
+gnomAD v4.1.0,97821918,C,T,0,Training
+gnomAD v4.1.0,97904819,G,C,0,Training
+gnomAD v4.1.0,97904188,G,A,0,Training
+gnomAD v4.1.0,97902756,G,T,0,Training
+gnomAD v4.1.0,97902311,T,C,0,Training
+gnomAD v4.1.0,97900647,C,T,0,Training
+gnomAD v4.1.0,97899754,A,C,0,Training
+gnomAD v4.1.0,97896484,T,C,0,Training
+gnomAD v4.1.0,97896003,A,G,0,Training
+gnomAD v4.1.0,97894535,T,A,0,Training
+gnomAD v4.1.0,97893786,C,T,0,Training
+gnomAD v4.1.0,97892171,T,C,0,Training
+gnomAD v4.1.0,97887860,A,G,0,Training
+gnomAD v4.1.0,97882384,G,A,0,Training
+gnomAD v4.1.0,97880621,T,C,0,Training
+gnomAD v4.1.0,97905645,T,G,0,Training
+gnomAD v4.1.0,97880058,A,T,0,Training
+gnomAD v4.1.0,97879893,A,T,0,Training
+gnomAD v4.1.0,97879463,G,A,0,Training
+gnomAD v4.1.0,97879105,T,C,0,Training
+gnomAD v4.1.0,97878532,T,C,0,Training
+gnomAD v4.1.0,97877129,C,A,0,Training
+gnomAD v4.1.0,97876861,G,A,0,Training
+gnomAD v4.1.0,97876511,C,A,0,Training
+gnomAD v4.1.0,97875596,G,T,0,Training
+gnomAD v4.1.0,97874583,A,T,0,Training
+gnomAD v4.1.0,97874130,G,T,0,Training
+gnomAD v4.1.0,97872022,T,A,0,Training
+gnomAD v4.1.0,97871831,T,C,0,Training
+gnomAD v4.1.0,97871727,A,G,0,Training
+gnomAD v4.1.0,97871267,T,G,0,Training
+gnomAD v4.1.0,97879961,G,C,0,Training
+gnomAD v4.1.0,97870773,G,A,0,Training
+gnomAD v4.1.0,97905893,A,T,0,Training
+gnomAD v4.1.0,97907357,G,T,0,Training
+gnomAD v4.1.0,97924921,A,T,0,Training
+gnomAD v4.1.0,97924516,T,A,0,Training
+gnomAD v4.1.0,97921829,A,C,0,Training
+gnomAD v4.1.0,97921165,C,T,0,Training
+gnomAD v4.1.0,97920274,T,C,0,Training
+gnomAD v4.1.0,97920117,T,A,0,Training
+gnomAD v4.1.0,97919695,C,A,0,Training
+gnomAD v4.1.0,97919270,A,G,0,Training
+gnomAD v4.1.0,97919234,A,C,0,Training
+gnomAD v4.1.0,97917839,C,T,0,Training
+gnomAD v4.1.0,97917609,T,C,0,Training
+gnomAD v4.1.0,97916558,G,T,0,Training
+gnomAD v4.1.0,97916557,G,A,0,Training
+gnomAD v4.1.0,97907089,T,C,0,Training
+gnomAD v4.1.0,97916304,T,C,0,Training
+gnomAD v4.1.0,97914006,G,A,0,Training
+gnomAD v4.1.0,97913996,T,C,0,Training
+gnomAD v4.1.0,97913230,A,C,0,Training
+gnomAD v4.1.0,97913003,T,C,0,Training
+gnomAD v4.1.0,97912938,G,C,0,Training
+gnomAD v4.1.0,97911593,A,G,0,Training
+gnomAD v4.1.0,97910946,G,T,0,Training
+gnomAD v4.1.0,97910689,C,T,0,Training
+gnomAD v4.1.0,97910626,C,A,0,Training
+gnomAD v4.1.0,97910622,T,A,0,Training
+gnomAD v4.1.0,97909892,A,G,0,Training
+gnomAD v4.1.0,97909835,C,T,0,Training
+gnomAD v4.1.0,97909223,T,C,0,Training
+gnomAD v4.1.0,97908954,A,C,0,Training
+gnomAD v4.1.0,97915881,T,G,0,Training
+gnomAD v4.1.0,97869825,C,T,0,Training
+gnomAD v4.1.0,97869646,T,C,0,Training
+gnomAD v4.1.0,97869448,G,C,0,Training
+gnomAD v4.1.0,97840812,T,G,0,Training
+gnomAD v4.1.0,97839868,C,A,0,Training
+gnomAD v4.1.0,97839838,G,A,0,Training
+gnomAD v4.1.0,97839419,C,T,0,Training
+gnomAD v4.1.0,97838871,A,T,0,Training
+gnomAD v4.1.0,97838601,T,C,0,Training
+gnomAD v4.1.0,97838334,C,T,0,Training
+gnomAD v4.1.0,97834937,G,A,0,Training
+gnomAD v4.1.0,97833919,C,A,0,Training
+gnomAD v4.1.0,97832995,G,A,0,Training
+gnomAD v4.1.0,97832815,A,G,0,Training
+gnomAD v4.1.0,97832175,C,G,0,Training
+gnomAD v4.1.0,97830671,C,T,0,Training
+gnomAD v4.1.0,97829450,A,T,0,Training
+gnomAD v4.1.0,97841896,T,C,0,Training
+gnomAD v4.1.0,97829262,T,C,0,Training
+gnomAD v4.1.0,97827381,A,G,0,Training
+gnomAD v4.1.0,97827356,A,G,0,Training
+gnomAD v4.1.0,97826284,T,A,0,Training
+gnomAD v4.1.0,97825129,C,T,0,Training
+gnomAD v4.1.0,97825021,C,T,0,Training
+gnomAD v4.1.0,97824253,A,G,0,Training
+gnomAD v4.1.0,97823249,G,A,0,Training
+gnomAD v4.1.0,97823025,T,C,0,Training
+gnomAD v4.1.0,97822961,A,C,0,Training
+gnomAD v4.1.0,97822247,T,C,0,Training
+gnomAD v4.1.0,97822236,C,A,0,Training
+gnomAD v4.1.0,97822234,C,A,0,Training
+gnomAD v4.1.0,97822232,C,A,0,Training
+gnomAD v4.1.0,97822127,C,T,0,Training
+gnomAD v4.1.0,97828694,T,C,0,Training
+gnomAD v4.1.0,97843695,A,C,0,Training
+gnomAD v4.1.0,97844683,A,G,0,Training
+gnomAD v4.1.0,97846969,G,A,0,Training
+gnomAD v4.1.0,97869434,G,T,0,Training
+gnomAD v4.1.0,97867635,A,T,0,Training
+gnomAD v4.1.0,97867312,C,T,0,Training
+gnomAD v4.1.0,97926350,C,T,0,Training
+gnomAD v4.1.0,97865495,A,G,0,Training
+gnomAD v4.1.0,97865392,A,G,0,Training
+gnomAD v4.1.0,97864883,T,C,0,Training
+gnomAD v4.1.0,97864798,T,C,0,Training
+gnomAD v4.1.0,97864745,A,C,0,Training
+gnomAD v4.1.0,97862537,C,T,0,Training
+gnomAD v4.1.0,97862275,C,T,0,Training
+gnomAD v4.1.0,97861577,A,C,0,Training
+gnomAD v4.1.0,97860891,G,A,0,Training
+gnomAD v4.1.0,97860391,A,G,0,Training
+gnomAD v4.1.0,97860240,G,A,0,Training
+gnomAD v4.1.0,97859555,A,G,0,Training
+gnomAD v4.1.0,97858406,G,T,0,Training
+gnomAD v4.1.0,97847990,C,T,0,Training
+gnomAD v4.1.0,97849505,T,A,0,Training
+gnomAD v4.1.0,97850337,A,G,0,Training
+gnomAD v4.1.0,97850729,T,G,0,Training
+gnomAD v4.1.0,97850799,C,T,0,Training
+gnomAD v4.1.0,97852393,C,T,0,Training
+gnomAD v4.1.0,97926308,C,A,0,Training
+gnomAD v4.1.0,97852606,A,G,0,Training
+gnomAD v4.1.0,97854852,C,T,0,Training
+gnomAD v4.1.0,97854936,C,A,0,Training
+gnomAD v4.1.0,97855367,T,G,0,Training
+gnomAD v4.1.0,97855833,G,A,0,Training
+gnomAD v4.1.0,97856823,C,T,0,Training
+gnomAD v4.1.0,97857614,C,T,0,Training
+gnomAD v4.1.0,97853179,C,T,0,Training
+gnomAD v4.1.0,97866967,G,C,0,Training
+gnomAD v4.1.0,97536498,T,G,0,Training
+gnomAD v4.1.0,97813535,T,C,0,Training
+gnomAD v4.1.0,97605870,T,C,0,Training
+gnomAD v4.1.0,97607854,G,A,0,Training
+gnomAD v4.1.0,97607895,T,A,0,Training
+gnomAD v4.1.0,97610168,A,C,0,Training
+gnomAD v4.1.0,97610169,C,A,0,Training
+gnomAD v4.1.0,97610206,C,T,0,Training
+gnomAD v4.1.0,97611109,C,T,0,Training
+gnomAD v4.1.0,97605539,A,T,0,Training
+gnomAD v4.1.0,97611522,A,T,0,Training
+gnomAD v4.1.0,97613327,T,G,0,Training
+gnomAD v4.1.0,97613437,T,C,0,Training
+gnomAD v4.1.0,97613672,T,C,0,Training
+gnomAD v4.1.0,97613950,C,T,0,Training
+gnomAD v4.1.0,97614118,C,A,0,Training
+gnomAD v4.1.0,97614752,G,T,0,Training
+gnomAD v4.1.0,97615162,C,T,0,Training
+gnomAD v4.1.0,97612954,C,T,0,Training
+gnomAD v4.1.0,97604115,T,C,0,Training
+gnomAD v4.1.0,97603245,A,G,0,Training
+gnomAD v4.1.0,97602340,C,T,0,Training
+gnomAD v4.1.0,97590494,A,G,0,Training
+gnomAD v4.1.0,97590907,A,G,0,Training
+gnomAD v4.1.0,97591019,T,C,0,Training
+gnomAD v4.1.0,97591468,T,G,0,Training
+gnomAD v4.1.0,97591864,A,G,0,Training
+gnomAD v4.1.0,97591888,C,T,0,Training
+gnomAD v4.1.0,97594649,A,C,0,Training
+gnomAD v4.1.0,97594925,A,C,0,Training
+gnomAD v4.1.0,97595421,T,C,0,Training
+gnomAD v4.1.0,97595846,C,T,0,Training
+gnomAD v4.1.0,97598778,G,A,0,Training
+gnomAD v4.1.0,97598807,T,C,0,Training
+gnomAD v4.1.0,97599056,G,A,0,Training
+gnomAD v4.1.0,97600017,G,C,0,Training
+gnomAD v4.1.0,97601591,G,A,0,Training
+gnomAD v4.1.0,97602012,A,G,0,Training
+gnomAD v4.1.0,97602112,A,G,0,Training
+gnomAD v4.1.0,97615199,T,C,0,Training
+gnomAD v4.1.0,97616335,A,T,0,Training
+gnomAD v4.1.0,97618428,T,A,0,Training
+gnomAD v4.1.0,97620014,C,A,0,Training
+gnomAD v4.1.0,97639882,A,C,0,Training
+gnomAD v4.1.0,97640420,T,C,0,Training
+gnomAD v4.1.0,97640717,G,C,0,Training
+gnomAD v4.1.0,97641256,C,T,0,Training
+gnomAD v4.1.0,97641572,A,G,0,Training
+gnomAD v4.1.0,97642515,T,C,0,Training
+gnomAD v4.1.0,97643780,G,T,0,Training
+gnomAD v4.1.0,97644333,C,T,0,Training
+gnomAD v4.1.0,97644402,T,C,0,Training
+gnomAD v4.1.0,97645282,C,G,0,Training
+gnomAD v4.1.0,97648460,C,T,0,Training
+gnomAD v4.1.0,97649417,T,C,0,Training
+gnomAD v4.1.0,97650668,C,T,0,Training
+gnomAD v4.1.0,97652764,G,A,0,Training
+gnomAD v4.1.0,97652880,C,T,0,Training
+gnomAD v4.1.0,97653138,T,G,0,Training
+gnomAD v4.1.0,97653321,A,T,0,Training
+gnomAD v4.1.0,97638734,C,T,0,Training
+gnomAD v4.1.0,97586475,T,C,0,Training
+gnomAD v4.1.0,97638244,G,A,0,Training
+gnomAD v4.1.0,97636631,T,A,0,Training
+gnomAD v4.1.0,97621574,T,C,0,Training
+gnomAD v4.1.0,97622169,A,G,0,Training
+gnomAD v4.1.0,97622602,C,T,0,Training
+gnomAD v4.1.0,97625561,G,T,0,Training
+gnomAD v4.1.0,97627839,A,G,0,Training
+gnomAD v4.1.0,97627875,T,C,0,Training
+gnomAD v4.1.0,97628324,A,T,0,Training
+gnomAD v4.1.0,97628501,T,C,0,Training
+gnomAD v4.1.0,97629468,G,A,0,Training
+gnomAD v4.1.0,97629708,T,A,0,Training
+gnomAD v4.1.0,97632627,C,G,0,Training
+gnomAD v4.1.0,97633323,G,A,0,Training
+gnomAD v4.1.0,97633375,C,A,0,Training
+gnomAD v4.1.0,97633513,A,G,0,Training
+gnomAD v4.1.0,97633661,T,G,0,Training
+gnomAD v4.1.0,97633844,T,A,0,Training
+gnomAD v4.1.0,97634656,A,T,0,Training
+gnomAD v4.1.0,97637621,G,T,0,Training
+gnomAD v4.1.0,97586473,T,C,0,Training
+gnomAD v4.1.0,97586469,T,C,0,Training
+gnomAD v4.1.0,97585100,T,C,0,Training
+gnomAD v4.1.0,97547215,T,G,0,Training
+gnomAD v4.1.0,97547671,G,A,0,Training
+gnomAD v4.1.0,97548082,A,G,0,Training
+gnomAD v4.1.0,97549850,A,T,0,Training
+gnomAD v4.1.0,97551474,G,A,0,Training
+gnomAD v4.1.0,97551534,C,G,0,Training
+gnomAD v4.1.0,97551677,A,G,0,Training
+gnomAD v4.1.0,97551916,T,C,0,Training
+gnomAD v4.1.0,97552641,T,G,0,Training
+gnomAD v4.1.0,97553179,G,A,0,Training
+gnomAD v4.1.0,97554441,T,C,0,Training
+gnomAD v4.1.0,97555399,C,T,0,Training
+gnomAD v4.1.0,97556754,A,G,0,Training
+gnomAD v4.1.0,97556786,T,C,0,Training
+gnomAD v4.1.0,97556873,T,C,0,Training
+gnomAD v4.1.0,97557329,G,T,0,Training
+gnomAD v4.1.0,97557821,T,C,0,Training
+gnomAD v4.1.0,97547155,C,T,0,Training
+gnomAD v4.1.0,97558087,C,A,0,Training
+gnomAD v4.1.0,97545393,T,C,0,Training
+gnomAD v4.1.0,97544695,T,G,0,Training
+gnomAD v4.1.0,97536723,T,C,0,Training
+gnomAD v4.1.0,97537712,A,C,0,Training
+gnomAD v4.1.0,97537744,A,G,0,Training
+gnomAD v4.1.0,97537802,G,A,0,Training
+gnomAD v4.1.0,97537968,G,A,0,Training
+gnomAD v4.1.0,97538352,A,G,0,Training
+gnomAD v4.1.0,97538534,A,C,0,Training
+gnomAD v4.1.0,97538862,C,T,0,Training
+gnomAD v4.1.0,97538956,G,A,0,Training
+gnomAD v4.1.0,97539162,T,C,0,Training
+gnomAD v4.1.0,97539588,C,T,0,Training
+gnomAD v4.1.0,97540545,A,G,0,Training
+gnomAD v4.1.0,97540666,T,C,0,Training
+gnomAD v4.1.0,97540792,T,C,0,Training
+gnomAD v4.1.0,97540794,T,A,0,Training
+gnomAD v4.1.0,97542019,T,A,0,Training
+gnomAD v4.1.0,97542129,T,C,0,Training
+gnomAD v4.1.0,97544726,A,G,0,Training
+gnomAD v4.1.0,97655057,A,G,0,Training
+gnomAD v4.1.0,97559139,C,G,0,Training
+gnomAD v4.1.0,97560261,G,A,0,Training
+gnomAD v4.1.0,97576840,G,A,0,Training
+gnomAD v4.1.0,97577156,C,T,0,Training
+gnomAD v4.1.0,97579383,A,C,0,Training
+gnomAD v4.1.0,97580440,G,C,0,Training
+gnomAD v4.1.0,97580936,G,T,0,Training
+gnomAD v4.1.0,97580946,G,A,0,Training
+gnomAD v4.1.0,97581118,G,A,0,Training
+gnomAD v4.1.0,97581263,G,C,0,Training
+gnomAD v4.1.0,97581323,T,A,0,Training
+gnomAD v4.1.0,97581715,T,C,0,Training
+gnomAD v4.1.0,97582775,A,T,0,Training
+gnomAD v4.1.0,97583044,T,C,0,Training
+gnomAD v4.1.0,97583193,G,A,0,Training
+gnomAD v4.1.0,97583268,C,G,0,Training
+gnomAD v4.1.0,97583955,T,C,0,Training
+gnomAD v4.1.0,97584029,G,C,0,Training
+gnomAD v4.1.0,97584393,T,G,0,Training
+gnomAD v4.1.0,97576164,T,C,0,Training
+gnomAD v4.1.0,97559192,C,G,0,Training
+gnomAD v4.1.0,97575315,C,T,0,Training
+gnomAD v4.1.0,97572623,T,C,0,Training
+gnomAD v4.1.0,97560674,G,A,0,Training
+gnomAD v4.1.0,97561245,A,G,0,Training
+gnomAD v4.1.0,97561760,G,A,0,Training
+gnomAD v4.1.0,97562999,G,A,0,Training
+gnomAD v4.1.0,97563555,G,C,0,Training
+gnomAD v4.1.0,97564752,T,C,0,Training
+gnomAD v4.1.0,97566168,C,T,0,Training
+gnomAD v4.1.0,97567703,T,C,0,Training
+gnomAD v4.1.0,97567875,T,A,0,Training
+gnomAD v4.1.0,97568142,A,T,0,Training
+gnomAD v4.1.0,97569697,C,A,0,Training
+gnomAD v4.1.0,97569928,A,G,0,Training
+gnomAD v4.1.0,97571061,G,A,0,Training
+gnomAD v4.1.0,97571276,C,T,0,Training
+gnomAD v4.1.0,97571302,C,T,0,Training
+gnomAD v4.1.0,97571730,T,A,0,Training
+gnomAD v4.1.0,97572535,T,C,0,Training
+gnomAD v4.1.0,97573370,T,C,0,Training
+CADD - Combined Annotation Dependent Depletion,97082328,A,T,1,Training
+gnomAD v4.1.0,97655126,C,T,0,Training
+gnomAD v4.1.0,97656803,G,A,0,Training
+gnomAD v4.1.0,97759261,G,C,0,Training
+gnomAD v4.1.0,97759944,C,T,0,Training
+gnomAD v4.1.0,97761278,C,T,0,Training
+gnomAD v4.1.0,97761524,A,G,0,Training
+gnomAD v4.1.0,97764312,G,T,0,Training
+gnomAD v4.1.0,97765331,T,C,0,Training
+gnomAD v4.1.0,97766056,C,T,0,Training
+gnomAD v4.1.0,97759239,T,C,0,Training
+gnomAD v4.1.0,97767665,A,T,0,Training
+gnomAD v4.1.0,97767974,G,C,0,Training
+gnomAD v4.1.0,97768098,G,A,0,Training
+gnomAD v4.1.0,97768945,C,A,0,Training
+gnomAD v4.1.0,97768956,C,T,0,Training
+gnomAD v4.1.0,97769409,G,A,0,Training
+gnomAD v4.1.0,97771053,T,C,0,Training
+gnomAD v4.1.0,97771200,G,A,0,Training
+gnomAD v4.1.0,97767776,G,T,0,Training
+gnomAD v4.1.0,97758024,C,T,0,Training
+gnomAD v4.1.0,97756137,A,G,0,Training
+gnomAD v4.1.0,97755629,T,A,0,Training
+gnomAD v4.1.0,97744710,C,G,0,Training
+gnomAD v4.1.0,97744839,T,C,0,Training
+gnomAD v4.1.0,97745053,C,T,0,Training
+gnomAD v4.1.0,97745547,C,A,0,Training
+gnomAD v4.1.0,97746154,G,T,0,Training
+gnomAD v4.1.0,97746734,C,T,0,Training
+gnomAD v4.1.0,97747241,C,A,0,Training
+gnomAD v4.1.0,97748672,G,T,0,Training
+gnomAD v4.1.0,97749770,C,A,0,Training
+gnomAD v4.1.0,97750529,C,T,0,Training
+gnomAD v4.1.0,97751456,G,A,0,Training
+gnomAD v4.1.0,97751458,G,A,0,Training
+gnomAD v4.1.0,97751460,G,A,0,Training
+gnomAD v4.1.0,97752720,C,A,0,Training
+gnomAD v4.1.0,97753331,C,T,0,Training
+gnomAD v4.1.0,97754764,C,G,0,Training
+gnomAD v4.1.0,97754818,T,A,0,Training
+gnomAD v4.1.0,97771248,C,T,0,Training
+gnomAD v4.1.0,97773671,C,T,0,Training
+gnomAD v4.1.0,97774154,G,A,0,Training
+gnomAD v4.1.0,97774596,G,A,0,Training
+gnomAD v4.1.0,97799022,G,A,0,Training
+gnomAD v4.1.0,97800111,G,A,0,Training
+gnomAD v4.1.0,97800698,T,A,0,Training
+gnomAD v4.1.0,97801190,A,G,0,Training
+gnomAD v4.1.0,97801871,G,T,0,Training
+gnomAD v4.1.0,97802581,A,C,0,Training
+gnomAD v4.1.0,97803448,C,G,0,Training
+gnomAD v4.1.0,97804922,C,A,0,Training
+gnomAD v4.1.0,97805670,A,C,0,Training
+gnomAD v4.1.0,97806377,C,T,0,Training
+gnomAD v4.1.0,97808179,C,T,0,Training
+gnomAD v4.1.0,97808576,T,C,0,Training
+gnomAD v4.1.0,97810003,C,T,0,Training
+gnomAD v4.1.0,97810055,C,G,0,Training
+gnomAD v4.1.0,97810139,T,C,0,Training
+gnomAD v4.1.0,97810219,A,G,0,Training
+gnomAD v4.1.0,97810554,G,A,0,Training
+gnomAD v4.1.0,97798054,C,T,0,Training
+gnomAD v4.1.0,97743554,T,C,0,Training
+gnomAD v4.1.0,97797097,A,T,0,Training
+gnomAD v4.1.0,97793134,C,T,0,Training
+gnomAD v4.1.0,97775271,G,A,0,Training
+gnomAD v4.1.0,97775735,C,T,0,Training
+gnomAD v4.1.0,97776100,T,C,0,Training
+gnomAD v4.1.0,97778192,G,A,0,Training
+gnomAD v4.1.0,97778695,G,A,0,Training
+gnomAD v4.1.0,97779212,G,C,0,Training
+gnomAD v4.1.0,97780938,C,T,0,Training
+gnomAD v4.1.0,97782815,C,G,0,Training
+gnomAD v4.1.0,97782862,T,C,0,Training
+gnomAD v4.1.0,97784267,T,G,0,Training
+gnomAD v4.1.0,97787849,A,G,0,Training
+gnomAD v4.1.0,97787954,G,A,0,Training
+gnomAD v4.1.0,97788110,T,C,0,Training
+gnomAD v4.1.0,97788147,G,A,0,Training
+gnomAD v4.1.0,97788182,A,G,0,Training
+gnomAD v4.1.0,97789146,G,A,0,Training
+gnomAD v4.1.0,97789565,G,A,0,Training
+gnomAD v4.1.0,97793453,A,C,0,Training
+gnomAD v4.1.0,97740933,C,T,0,Training
+gnomAD v4.1.0,97738264,T,C,0,Training
+gnomAD v4.1.0,97736605,G,C,0,Training
+gnomAD v4.1.0,97681423,G,A,0,Training
+gnomAD v4.1.0,97681543,T,C,0,Training
+gnomAD v4.1.0,97683867,G,T,0,Training
+gnomAD v4.1.0,97684229,T,C,0,Training
+gnomAD v4.1.0,97684416,G,A,0,Training
+gnomAD v4.1.0,97684572,T,A,0,Training
+gnomAD v4.1.0,97686501,G,A,0,Training
+gnomAD v4.1.0,97686509,A,C,0,Training
+gnomAD v4.1.0,97686569,G,A,0,Training
+gnomAD v4.1.0,97686636,C,A,0,Training
+gnomAD v4.1.0,97687025,A,C,0,Training
+gnomAD v4.1.0,97687048,G,A,0,Training
+gnomAD v4.1.0,97687159,T,C,0,Training
+gnomAD v4.1.0,97688996,G,T,0,Training
+gnomAD v4.1.0,97688997,A,T,0,Training
+gnomAD v4.1.0,97689491,G,A,0,Training
+gnomAD v4.1.0,97689598,T,C,0,Training
+gnomAD v4.1.0,97680544,C,G,0,Training
+gnomAD v4.1.0,97689766,T,C,0,Training
+gnomAD v4.1.0,97679300,T,C,0,Training
+gnomAD v4.1.0,97677710,G,A,0,Training
+gnomAD v4.1.0,97658589,A,T,0,Training
+gnomAD v4.1.0,97660610,G,T,0,Training
+gnomAD v4.1.0,97661037,C,T,0,Training
+gnomAD v4.1.0,97661161,A,C,0,Training
+gnomAD v4.1.0,97662030,C,T,0,Training
+gnomAD v4.1.0,97662494,G,A,0,Training
+gnomAD v4.1.0,97662499,G,A,0,Training
+gnomAD v4.1.0,97665524,A,T,0,Training
+gnomAD v4.1.0,97666974,T,C,0,Training
+gnomAD v4.1.0,97668310,C,T,0,Training
+gnomAD v4.1.0,97670378,C,T,0,Training
+gnomAD v4.1.0,97671963,G,T,0,Training
+gnomAD v4.1.0,97674349,G,A,0,Training
+gnomAD v4.1.0,97675411,T,C,0,Training
+gnomAD v4.1.0,97675556,G,A,0,Training
+gnomAD v4.1.0,97675767,G,T,0,Training
+gnomAD v4.1.0,97676272,C,T,0,Training
+gnomAD v4.1.0,97677737,T,C,0,Training
+gnomAD v4.1.0,97656638,C,T,0,Training
+gnomAD v4.1.0,97689888,C,G,0,Training
+gnomAD v4.1.0,97692035,C,T,0,Training
+gnomAD v4.1.0,97719971,A,G,0,Training
+gnomAD v4.1.0,97720521,T,C,0,Training
+gnomAD v4.1.0,97722199,C,T,0,Training
+gnomAD v4.1.0,97724305,G,T,0,Training
+gnomAD v4.1.0,97724307,G,T,0,Training
+gnomAD v4.1.0,97724309,T,G,0,Training
+gnomAD v4.1.0,97724311,T,G,0,Training
+gnomAD v4.1.0,97724313,T,G,0,Training
+gnomAD v4.1.0,97727500,T,C,0,Training
+gnomAD v4.1.0,97729289,C,T,0,Training
+gnomAD v4.1.0,97732650,C,T,0,Training
+gnomAD v4.1.0,97735163,A,G,0,Training
+gnomAD v4.1.0,97735633,C,A,0,Training
+gnomAD v4.1.0,97736586,G,A,0,Training
+gnomAD v4.1.0,97718088,A,G,0,Training
+gnomAD v4.1.0,97691336,A,G,0,Training
+gnomAD v4.1.0,97717150,G,A,0,Training
+gnomAD v4.1.0,97716667,A,T,0,Training
+gnomAD v4.1.0,97692777,T,A,0,Training
+gnomAD v4.1.0,97693017,G,A,0,Training
+gnomAD v4.1.0,97694002,G,A,0,Training
+gnomAD v4.1.0,97694771,T,C,0,Training
+gnomAD v4.1.0,97695955,T,C,0,Training
+gnomAD v4.1.0,97696004,C,T,0,Training
+gnomAD v4.1.0,97696619,A,T,0,Training
+gnomAD v4.1.0,97696989,C,A,0,Training
+gnomAD v4.1.0,97698769,C,A,0,Training
+gnomAD v4.1.0,97705649,A,G,0,Training
+gnomAD v4.1.0,97707120,G,T,0,Training
+gnomAD v4.1.0,97708245,G,T,0,Training
+gnomAD v4.1.0,97708478,T,C,0,Training
+gnomAD v4.1.0,97709372,A,T,0,Training
+gnomAD v4.1.0,97714685,G,A,0,Training
+gnomAD v4.1.0,97714925,G,A,0,Training
+gnomAD v4.1.0,97716704,T,C,0,Training
+CADD - Combined Annotation Dependent Depletion,97082472,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373645,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082472,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97382438,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450079,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450085,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450097,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450098,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450102,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450104,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450104,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450118,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450121,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450154,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382428,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450157,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382418,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97382413,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373587,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373590,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373593,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373606,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373610,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97373610,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373613,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97373613,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373619,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97373619,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373623,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373638,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382395,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382401,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382404,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382417,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373584,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450187,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515728,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515940,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549562,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549571,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549578,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97549578,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549581,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549595,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549598,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549609,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549613,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549630,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549659,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549660,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97515940,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450199,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515938,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515933,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97515746,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515762,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97515767,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515773,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515782,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515793,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97515793,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97515845,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515847,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97515851,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515860,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515908,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515932,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515933,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549667,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373567,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97193071,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193083,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193104,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193110,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193113,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193140,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193144,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97193145,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97193158,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193161,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193170,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193174,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97193174,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97193188,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098632,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193198,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97098617,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098609,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082458,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082461,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098491,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098530,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098557,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098560,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098563,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098569,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098593,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098596,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098609,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373563,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193209,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305327,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97305327,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97305331,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305342,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97305342,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97306179,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306180,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306183,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306192,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306231,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306249,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306258,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306266,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97306271,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97305325,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305306,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97305286,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193227,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193233,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193243,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97234884,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234896,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234911,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234922,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97234935,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234968,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234983,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305268,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305271,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305305,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082444,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549697,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721512,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721524,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721527,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721533,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721551,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721554,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721557,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721568,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97721568,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97721578,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721614,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721653,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721662,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721663,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97699541,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740394,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699493,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699354,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97699376,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699379,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699398,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97699398,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97699405,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97699414,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97699425,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97699466,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699473,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97699473,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97699481,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699517,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97699354,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97740417,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97740421,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883290,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883291,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97883292,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97883299,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883302,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883311,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883314,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883327,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97883347,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883361,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97883361,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97920886,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97920897,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97883287,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740417,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97883275,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828190,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740448,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740451,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740452,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97740467,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97740472,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740476,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97828124,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828127,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828136,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828181,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828187,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883267,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549685,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691791,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691765,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97573862,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573865,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573880,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573895,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573904,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573916,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573943,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573944,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97573949,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573952,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573955,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573958,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573967,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593220,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593223,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593235,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573850,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573843,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549707,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549708,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549712,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549721,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549732,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549739,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549742,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573763,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573780,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97573780,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97573811,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573826,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573832,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573838,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573842,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97573847,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593253,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593283,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97679116,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97679117,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97679117,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97679128,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97679131,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97679133,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97679152,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97679160,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97679160,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97691719,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691734,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691743,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691749,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691765,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97679101,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593256,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595163,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97595149,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593325,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593331,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593349,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593357,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97593363,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97593374,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97595059,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595059,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97595059,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97595065,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595074,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595088,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97595098,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595116,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595158,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082472,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082444,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082428,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97449951,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97449951,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97450048,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450057,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450057,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97450057,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450224,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450224,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97450224,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450225,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97450225,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450225,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97450782,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450787,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450803,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97447780,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450810,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97447737,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97446958,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97381412,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97381415,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97382382,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97382391,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97382391,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97382392,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382392,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97382392,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97382462,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382462,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97382462,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97382463,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97382463,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97382463,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97386891,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97447663,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97381406,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97450876,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97450882,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97534224,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97534415,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97534416,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97534416,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97534417,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97536531,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97536826,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97536826,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97536851,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97536894,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97543365,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97543389,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97549558,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97549558,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97549558,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97529469,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97450880,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97527734,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97515725,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97450898,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97451202,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97451202,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97451205,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97476994,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97477043,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97492709,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97505365,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97514098,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97514804,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97514804,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97515724,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97515724,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97515724,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97515725,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97515725,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97549937,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97381403,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97381399,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97193250,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97207133,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97234850,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97234850,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97234995,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234995,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97234995,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97234996,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97234996,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97234996,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97238371,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97238409,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97254403,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97254462,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97254463,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97193250,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97260173,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97193250,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193249,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97097712,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97098487,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97098487,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97098487,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97098633,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098633,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97098633,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97098634,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97098634,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97098634,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97172201,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97186151,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97193067,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97193067,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97193249,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97193249,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97381401,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97262773,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97301638,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97354699,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97373559,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97373559,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97373559,A,T,1,Training
+gnomAD v4.1.0,97536684,G,T,0,Training
+CADD - Combined Annotation Dependent Depletion,97373645,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97373645,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97373646,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97373646,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97373646,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97376583,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97376583,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97376604,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97381359,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97381365,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97354699,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97294695,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97342040,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97329060,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97301644,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97305257,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97305257,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97305257,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97305379,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97305379,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97305380,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97306175,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97306175,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97306175,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97306310,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97306310,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97306310,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97306314,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97306319,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97342040,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082440,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97553585,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97553799,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97828112,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97828197,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828197,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97828197,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97830274,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97858124,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97883263,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883263,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97883375,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883375,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97883375,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97883376,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97883376,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97883376,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97884454,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97828112,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97884743,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97828112,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97813338,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97740391,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97740391,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97740480,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740480,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97740480,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97740481,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97740481,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97740481,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97741969,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97780502,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97780632,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97787631,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97787637,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97799061,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97810361,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97813347,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97740391,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97899631,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97899635,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97082332,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082333,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082333,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082348,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082357,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97082357,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082360,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082365,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082369,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082378,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97082386,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082389,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082410,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082413,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97082424,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97079140,G,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97899635,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97079128,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079078,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97901297,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97920882,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97920882,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97920882,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97920883,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97920883,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97920883,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97078998,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97078998,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97079011,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079014,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079020,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079047,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97079051,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97079066,G,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97079087,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97553668,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97723685,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97722847,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97593388,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97593395,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97595056,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595056,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97595056,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97595058,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595058,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97595058,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97595168,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97595168,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97595168,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97597054,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97599292,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97603324,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97603345,G,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97593388,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97603346,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97593388,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97593216,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97553825,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97559690,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97563702,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97573758,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97573758,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97573758,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97573971,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573971,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97573971,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97573972,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97573972,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97573972,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97591547,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97591549,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97593216,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97593216,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97723679,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97603347,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97603388,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97691800,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97699349,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97699349,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97699349,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97710332,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97710332,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97710333,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97721508,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97721508,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97721508,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97721673,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97721673,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97721673,T,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97722826,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97722831,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97691800,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97603383,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97691800,T,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691799,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97616557,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97629216,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97651538,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97678517,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97679093,A,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97679093,A,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97679093,A,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97679094,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97679094,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97679094,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97690648,T,C,1,Training
+CADD - Combined Annotation Dependent Depletion,97691716,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691716,C,G,1,Training
+CADD - Combined Annotation Dependent Depletion,97691716,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97691799,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97691799,C,T,1,Training
+CADD - Combined Annotation Dependent Depletion,97920901,C,A,1,Training
+CADD - Combined Annotation Dependent Depletion,97920904,T,A,1,Training
+gnomAD v4.1.0,97536052,T,C,0,Training
+gnomAD v4.1.0,97255506,C,T,0,Training
+gnomAD v4.1.0,97255590,T,C,0,Training
+gnomAD v4.1.0,97255671,A,G,0,Training
+gnomAD v4.1.0,97255704,T,C,0,Training
+gnomAD v4.1.0,97255836,A,G,0,Training
+gnomAD v4.1.0,97255932,G,A,0,Training
+gnomAD v4.1.0,97255422,G,A,0,Training
+gnomAD v4.1.0,97257116,G,T,0,Training
+gnomAD v4.1.0,97257454,G,T,0,Training
+gnomAD v4.1.0,97257464,A,G,0,Training
+gnomAD v4.1.0,97257508,A,G,0,Training
+gnomAD v4.1.0,97258045,G,T,0,Training
+gnomAD v4.1.0,97258061,T,G,0,Training
+gnomAD v4.1.0,97258063,C,A,0,Training
+gnomAD v4.1.0,97257452,T,G,0,Training
+gnomAD v4.1.0,97255319,T,A,0,Training
+gnomAD v4.1.0,97255318,G,A,0,Training
+gnomAD v4.1.0,97254909,T,C,0,Training
+gnomAD v4.1.0,97250087,T,C,0,Training
+gnomAD v4.1.0,97250201,C,T,0,Training
+gnomAD v4.1.0,97250585,A,C,0,Training
+gnomAD v4.1.0,97250611,C,T,0,Training
+gnomAD v4.1.0,97251061,A,C,0,Training
+gnomAD v4.1.0,97251412,A,T,0,Training
+gnomAD v4.1.0,97251644,C,T,0,Training
+gnomAD v4.1.0,97251723,A,C,0,Training
+gnomAD v4.1.0,97252062,T,C,0,Training
+gnomAD v4.1.0,97252113,G,T,0,Training
+gnomAD v4.1.0,97252431,C,T,0,Training
+gnomAD v4.1.0,97252519,C,T,0,Training
+gnomAD v4.1.0,97254056,C,T,0,Training
+gnomAD v4.1.0,97254291,T,C,0,Training
+gnomAD v4.1.0,97254378,G,A,0,Training
+gnomAD v4.1.0,97258453,C,T,0,Training
+gnomAD v4.1.0,97259377,A,T,0,Training
+gnomAD v4.1.0,97260123,T,C,0,Training
+gnomAD v4.1.0,97260544,T,C,0,Training
+gnomAD v4.1.0,97267878,G,A,0,Training
+gnomAD v4.1.0,97268376,C,T,0,Training
+gnomAD v4.1.0,97268788,A,T,0,Training
+gnomAD v4.1.0,97269658,A,G,0,Training
+gnomAD v4.1.0,97270111,G,C,0,Training
+gnomAD v4.1.0,97270660,G,A,0,Training
+gnomAD v4.1.0,97271101,T,C,0,Training
+gnomAD v4.1.0,97271472,C,T,0,Training
+gnomAD v4.1.0,97271681,T,C,0,Training
+gnomAD v4.1.0,97271792,C,T,0,Training
+gnomAD v4.1.0,97272148,C,T,0,Training
+gnomAD v4.1.0,97272622,C,A,0,Training
+gnomAD v4.1.0,97272798,G,C,0,Training
+gnomAD v4.1.0,97273304,C,T,0,Training
+gnomAD v4.1.0,97274122,C,T,0,Training
+gnomAD v4.1.0,97267721,C,T,0,Training
+gnomAD v4.1.0,97249599,A,T,0,Training
+gnomAD v4.1.0,97267158,C,T,0,Training
+gnomAD v4.1.0,97266469,G,T,0,Training
+gnomAD v4.1.0,97261517,A,T,0,Training
+gnomAD v4.1.0,97261527,G,A,0,Training
+gnomAD v4.1.0,97262264,G,C,0,Training
+gnomAD v4.1.0,97262325,G,A,0,Training
+gnomAD v4.1.0,97262941,A,C,0,Training
+gnomAD v4.1.0,97263680,A,G,0,Training
+gnomAD v4.1.0,97264152,G,A,0,Training
+gnomAD v4.1.0,97264311,C,T,0,Training
+gnomAD v4.1.0,97265070,G,A,0,Training
+gnomAD v4.1.0,97265308,C,T,0,Training
+gnomAD v4.1.0,97265555,C,T,0,Training
+gnomAD v4.1.0,97265846,T,C,0,Training
+gnomAD v4.1.0,97265974,A,G,0,Training
+gnomAD v4.1.0,97266131,G,T,0,Training
+gnomAD v4.1.0,97266405,A,G,0,Training
+gnomAD v4.1.0,97266761,T,C,0,Training
+gnomAD v4.1.0,97249362,G,A,0,Training
+gnomAD v4.1.0,97249336,C,T,0,Training
+gnomAD v4.1.0,97249109,T,C,0,Training
+gnomAD v4.1.0,97225449,T,C,0,Training
+gnomAD v4.1.0,97225544,A,T,0,Training
+gnomAD v4.1.0,97225563,T,G,0,Training
+gnomAD v4.1.0,97225908,G,C,0,Training
+gnomAD v4.1.0,97227767,C,T,0,Training
+gnomAD v4.1.0,97228136,A,T,0,Training
+gnomAD v4.1.0,97228302,G,A,0,Training
+gnomAD v4.1.0,97228886,C,T,0,Training
+gnomAD v4.1.0,97228979,C,T,0,Training
+gnomAD v4.1.0,97229219,A,G,0,Training
+gnomAD v4.1.0,97229220,G,A,0,Training
+gnomAD v4.1.0,97229606,A,G,0,Training
+gnomAD v4.1.0,97230238,T,G,0,Training
+gnomAD v4.1.0,97230355,C,T,0,Training
+gnomAD v4.1.0,97231155,A,T,0,Training
+gnomAD v4.1.0,97224496,C,T,0,Training
+gnomAD v4.1.0,97231380,T,A,0,Training
+gnomAD v4.1.0,97224180,G,T,0,Training
+gnomAD v4.1.0,97221459,C,T,0,Training
+gnomAD v4.1.0,97215164,C,T,0,Training
+gnomAD v4.1.0,97215786,T,C,0,Training
+gnomAD v4.1.0,97216470,G,A,0,Training
+gnomAD v4.1.0,97216820,A,G,0,Training
+gnomAD v4.1.0,97217547,G,T,0,Training
+gnomAD v4.1.0,97217632,T,A,0,Training
+gnomAD v4.1.0,97217897,G,A,0,Training
+gnomAD v4.1.0,97218189,T,C,0,Training
+gnomAD v4.1.0,97218441,T,C,0,Training
+gnomAD v4.1.0,97218772,T,C,0,Training
+gnomAD v4.1.0,97219928,T,C,0,Training
+gnomAD v4.1.0,97219930,T,C,0,Training
+gnomAD v4.1.0,97220436,C,A,0,Training
+gnomAD v4.1.0,97220480,T,C,0,Training
+gnomAD v4.1.0,97220963,T,G,0,Training
+gnomAD v4.1.0,97223275,G,A,0,Training
+gnomAD v4.1.0,97274191,A,G,0,Training
+gnomAD v4.1.0,97231558,A,G,0,Training
+gnomAD v4.1.0,97232668,T,C,0,Training
+gnomAD v4.1.0,97240889,A,G,0,Training
+gnomAD v4.1.0,97242006,C,A,0,Training
+gnomAD v4.1.0,97242012,C,T,0,Training
+gnomAD v4.1.0,97242124,G,A,0,Training
+gnomAD v4.1.0,97242432,C,T,0,Training
+gnomAD v4.1.0,97242632,T,C,0,Training
+gnomAD v4.1.0,97242705,T,A,0,Training
+gnomAD v4.1.0,97242718,A,G,0,Training
+gnomAD v4.1.0,97242936,T,C,0,Training
+gnomAD v4.1.0,97242955,T,C,0,Training
+gnomAD v4.1.0,97243497,A,G,0,Training
+gnomAD v4.1.0,97245398,C,T,0,Training
+gnomAD v4.1.0,97245896,A,G,0,Training
+gnomAD v4.1.0,97246005,G,A,0,Training
+gnomAD v4.1.0,97247570,G,A,0,Training
+gnomAD v4.1.0,97240681,C,T,0,Training
+gnomAD v4.1.0,97231591,T,C,0,Training
+gnomAD v4.1.0,97239342,T,C,0,Training
+gnomAD v4.1.0,97238644,C,T,0,Training
+gnomAD v4.1.0,97233081,C,G,0,Training
+gnomAD v4.1.0,97233366,G,T,0,Training
+gnomAD v4.1.0,97233670,C,T,0,Training
+gnomAD v4.1.0,97233724,G,C,0,Training
+gnomAD v4.1.0,97234147,C,A,0,Training
+gnomAD v4.1.0,97234201,T,C,0,Training
+gnomAD v4.1.0,97235033,C,T,0,Training
+gnomAD v4.1.0,97235329,T,A,0,Training
+gnomAD v4.1.0,97235383,C,T,0,Training
+gnomAD v4.1.0,97235478,A,G,0,Training
+gnomAD v4.1.0,97235847,C,T,0,Training
+gnomAD v4.1.0,97237769,C,T,0,Training
+gnomAD v4.1.0,97237996,T,C,0,Training
+gnomAD v4.1.0,97238007,A,T,0,Training
+gnomAD v4.1.0,97238486,G,A,0,Training
+gnomAD v4.1.0,97239242,T,C,0,Training
+gnomAD v4.1.0,97274352,A,T,0,Training
+gnomAD v4.1.0,97275567,T,C,0,Training
+gnomAD v4.1.0,97276449,A,G,0,Training
+gnomAD v4.1.0,97296142,A,G,0,Training
+gnomAD v4.1.0,97296416,T,C,0,Training
+gnomAD v4.1.0,97296869,T,A,0,Training
+gnomAD v4.1.0,97298517,A,G,0,Training
+gnomAD v4.1.0,97298570,C,A,0,Training
+gnomAD v4.1.0,97299349,T,A,0,Training
+gnomAD v4.1.0,97299469,C,A,0,Training
+gnomAD v4.1.0,97299520,A,G,0,Training
+gnomAD v4.1.0,97300124,A,T,0,Training
+gnomAD v4.1.0,97301151,C,G,0,Training
+gnomAD v4.1.0,97301218,A,T,0,Training
+gnomAD v4.1.0,97301310,C,G,0,Training
+gnomAD v4.1.0,97301862,G,A,0,Training
+gnomAD v4.1.0,97301985,C,T,0,Training
+gnomAD v4.1.0,97302048,A,T,0,Training
+gnomAD v4.1.0,97295563,T,C,0,Training
+gnomAD v4.1.0,97302774,T,G,0,Training
+gnomAD v4.1.0,97295105,A,G,0,Training
+gnomAD v4.1.0,97293840,C,T,0,Training
+gnomAD v4.1.0,97290739,C,G,0,Training
+gnomAD v4.1.0,97290800,C,G,0,Training
+gnomAD v4.1.0,97290908,A,C,0,Training
+gnomAD v4.1.0,97291023,G,A,0,Training
+gnomAD v4.1.0,97291029,C,T,0,Training
+gnomAD v4.1.0,97291488,C,A,0,Training
+gnomAD v4.1.0,97291580,C,T,0,Training
+gnomAD v4.1.0,97291747,T,G,0,Training
+gnomAD v4.1.0,97291868,C,A,0,Training
+gnomAD v4.1.0,97291981,T,C,0,Training
+gnomAD v4.1.0,97292393,C,A,0,Training
+gnomAD v4.1.0,97536194,G,A,0,Training
+gnomAD v4.1.0,97292708,G,A,0,Training
+gnomAD v4.1.0,97292710,G,A,0,Training
+gnomAD v4.1.0,97293464,A,T,0,Training
+gnomAD v4.1.0,97294080,G,A,0,Training
+gnomAD v4.1.0,97290540,C,A,0,Training
+gnomAD v4.1.0,97303290,A,G,0,Training
+gnomAD v4.1.0,97304354,C,T,0,Training
+gnomAD v4.1.0,97317395,G,C,0,Training
+gnomAD v4.1.0,97317429,C,T,0,Training
+gnomAD v4.1.0,97317850,C,A,0,Training
+gnomAD v4.1.0,97317892,C,T,0,Training
+gnomAD v4.1.0,97318104,T,C,0,Training
+gnomAD v4.1.0,97318312,T,C,0,Training
+gnomAD v4.1.0,97318397,A,C,0,Training
+gnomAD v4.1.0,97318407,G,C,0,Training
+gnomAD v4.1.0,97318429,T,G,0,Training
+gnomAD v4.1.0,97318452,T,A,0,Training
+gnomAD v4.1.0,97318726,C,G,0,Training
+gnomAD v4.1.0,97319066,G,C,0,Training
+gnomAD v4.1.0,97319069,T,C,0,Training
+gnomAD v4.1.0,97319669,A,G,0,Training
+gnomAD v4.1.0,97319747,T,C,0,Training
+gnomAD v4.1.0,97316820,A,T,0,Training
+gnomAD v4.1.0,97303879,G,A,0,Training
+gnomAD v4.1.0,97316470,C,T,0,Training
+gnomAD v4.1.0,97315483,A,G,0,Training
+gnomAD v4.1.0,97306391,C,A,0,Training
+gnomAD v4.1.0,97306925,C,T,0,Training
+gnomAD v4.1.0,97307145,T,G,0,Training
+gnomAD v4.1.0,97308692,G,A,0,Training
+gnomAD v4.1.0,97309277,T,C,0,Training
+gnomAD v4.1.0,97309557,A,G,0,Training
+gnomAD v4.1.0,97311603,C,T,0,Training
+gnomAD v4.1.0,97312055,G,T,0,Training
+gnomAD v4.1.0,97312298,A,G,0,Training
+gnomAD v4.1.0,97312496,G,A,0,Training
+gnomAD v4.1.0,97313168,C,T,0,Training
+gnomAD v4.1.0,97313828,C,T,0,Training
+gnomAD v4.1.0,97313938,G,A,0,Training
+gnomAD v4.1.0,97313979,A,G,0,Training
+gnomAD v4.1.0,97315117,C,T,0,Training
+gnomAD v4.1.0,97316084,G,T,0,Training
+gnomAD v4.1.0,97214760,G,A,0,Training
+gnomAD v4.1.0,97290273,C,T,0,Training
+gnomAD v4.1.0,97289984,G,A,0,Training
+gnomAD v4.1.0,97282748,G,A,0,Training
+gnomAD v4.1.0,97283136,T,A,0,Training
+gnomAD v4.1.0,97283373,A,G,0,Training
+gnomAD v4.1.0,97283642,T,C,0,Training
+gnomAD v4.1.0,97283692,T,C,0,Training
+gnomAD v4.1.0,97283824,G,A,0,Training
+gnomAD v4.1.0,97284134,T,C,0,Training
+gnomAD v4.1.0,97284588,T,C,0,Training
+gnomAD v4.1.0,97284620,G,A,0,Training
+gnomAD v4.1.0,97284633,T,C,0,Training
+gnomAD v4.1.0,97284777,A,C,0,Training
+gnomAD v4.1.0,97284970,T,C,0,Training
+gnomAD v4.1.0,97285020,T,C,0,Training
+gnomAD v4.1.0,97285172,T,C,0,Training
+gnomAD v4.1.0,97285282,C,T,0,Training
+gnomAD v4.1.0,97282529,G,C,0,Training
+gnomAD v4.1.0,97285399,T,A,0,Training
+gnomAD v4.1.0,97282222,C,T,0,Training
+gnomAD v4.1.0,97282108,A,C,0,Training
+gnomAD v4.1.0,97277017,T,G,0,Training
+gnomAD v4.1.0,97277739,G,A,0,Training
+gnomAD v4.1.0,97278146,C,G,0,Training
+gnomAD v4.1.0,97278249,A,T,0,Training
+gnomAD v4.1.0,97278308,A,G,0,Training
+gnomAD v4.1.0,97278492,G,A,0,Training
+gnomAD v4.1.0,97280209,C,T,0,Training
+gnomAD v4.1.0,97280537,G,A,0,Training
+gnomAD v4.1.0,97281036,T,C,0,Training
+gnomAD v4.1.0,97281363,T,C,0,Training
+gnomAD v4.1.0,97281368,C,A,0,Training
+gnomAD v4.1.0,97281608,A,G,0,Training
+gnomAD v4.1.0,97281762,A,G,0,Training
+gnomAD v4.1.0,97281833,T,C,0,Training
+gnomAD v4.1.0,97282033,C,T,0,Training
+gnomAD v4.1.0,97282222,C,G,0,Training
+gnomAD v4.1.0,97290091,T,C,0,Training
+gnomAD v4.1.0,97285417,C,T,0,Training
+gnomAD v4.1.0,97285703,A,G,0,Training
+gnomAD v4.1.0,97288190,T,C,0,Training
+gnomAD v4.1.0,97288242,A,C,0,Training
+gnomAD v4.1.0,97288331,G,C,0,Training
+gnomAD v4.1.0,97288555,C,T,0,Training
+gnomAD v4.1.0,97288664,C,A,0,Training
+gnomAD v4.1.0,97288720,C,G,0,Training
+gnomAD v4.1.0,97288737,G,A,0,Training
+gnomAD v4.1.0,97288818,G,T,0,Training
+gnomAD v4.1.0,97289004,C,T,0,Training
+gnomAD v4.1.0,97289009,C,T,0,Training
+gnomAD v4.1.0,97289242,G,A,0,Training
+gnomAD v4.1.0,97289799,G,A,0,Training
+gnomAD v4.1.0,97289856,T,G,0,Training
+gnomAD v4.1.0,97289875,T,C,0,Training
+gnomAD v4.1.0,97289955,A,C,0,Training
+gnomAD v4.1.0,97288166,G,A,0,Training
+gnomAD v4.1.0,97285418,G,A,0,Training
+gnomAD v4.1.0,97288039,C,G,0,Training
+gnomAD v4.1.0,97287976,A,T,0,Training
+gnomAD v4.1.0,97286082,C,T,0,Training
+gnomAD v4.1.0,97286252,C,A,0,Training
+gnomAD v4.1.0,97286288,C,T,0,Training
+gnomAD v4.1.0,97286539,C,T,0,Training
+gnomAD v4.1.0,97286819,G,A,0,Training
+gnomAD v4.1.0,97286896,G,A,0,Training
+gnomAD v4.1.0,97286920,C,T,0,Training
+gnomAD v4.1.0,97287255,A,G,0,Training
+gnomAD v4.1.0,97287291,T,G,0,Training
+gnomAD v4.1.0,97287366,G,A,0,Training
+gnomAD v4.1.0,97287542,C,A,0,Training
+gnomAD v4.1.0,97287558,T,C,0,Training
+gnomAD v4.1.0,97287735,G,T,0,Training
+gnomAD v4.1.0,97287787,T,G,0,Training
+gnomAD v4.1.0,97287947,C,T,0,Training
+gnomAD v4.1.0,97288012,C,G,0,Training
+gnomAD v4.1.0,97211385,C,T,0,Training
+gnomAD v4.1.0,97210963,G,A,0,Training
+gnomAD v4.1.0,97210704,A,G,0,Training
+gnomAD v4.1.0,97130935,A,C,0,Training
+gnomAD v4.1.0,97132544,T,G,0,Training
+gnomAD v4.1.0,97133324,T,A,0,Training
+gnomAD v4.1.0,97133505,C,T,0,Training
+gnomAD v4.1.0,97133864,C,T,0,Training
+gnomAD v4.1.0,97133978,C,G,0,Training
+gnomAD v4.1.0,97134016,T,A,0,Training
+gnomAD v4.1.0,97134018,T,A,0,Training
+gnomAD v4.1.0,97134020,T,A,0,Training
+gnomAD v4.1.0,97134022,T,A,0,Training
+gnomAD v4.1.0,97134024,T,A,0,Training
+gnomAD v4.1.0,97134026,T,A,0,Training
+gnomAD v4.1.0,97134028,T,A,0,Training
+gnomAD v4.1.0,97134030,T,A,0,Training
+gnomAD v4.1.0,97134032,T,A,0,Training
+gnomAD v4.1.0,97130228,T,C,0,Training
+gnomAD v4.1.0,97134034,T,A,0,Training
+gnomAD v4.1.0,97129680,T,C,0,Training
+gnomAD v4.1.0,97129438,T,C,0,Training
+gnomAD v4.1.0,97119129,C,G,0,Training
+gnomAD v4.1.0,97120381,A,G,0,Training
+gnomAD v4.1.0,97123274,C,T,0,Training
+gnomAD v4.1.0,97123357,C,T,0,Training
+gnomAD v4.1.0,97123777,G,T,0,Training
+gnomAD v4.1.0,97125880,T,A,0,Training
+gnomAD v4.1.0,97125956,C,T,0,Training
+gnomAD v4.1.0,97126001,C,G,0,Training
+gnomAD v4.1.0,97126137,C,A,0,Training
+gnomAD v4.1.0,97127219,T,C,0,Training
+gnomAD v4.1.0,97128504,G,T,0,Training
+gnomAD v4.1.0,97128888,A,G,0,Training
+gnomAD v4.1.0,97129133,T,G,0,Training
+gnomAD v4.1.0,97129184,C,T,0,Training
+gnomAD v4.1.0,97129241,T,C,0,Training
+gnomAD v4.1.0,97129477,G,A,0,Training
+gnomAD v4.1.0,97119090,A,G,0,Training
+gnomAD v4.1.0,97134483,G,A,0,Training
+gnomAD v4.1.0,97135354,C,G,0,Training
+gnomAD v4.1.0,97146354,G,A,0,Training
+gnomAD v4.1.0,97147734,G,A,0,Training
+gnomAD v4.1.0,97148253,T,G,0,Training
+gnomAD v4.1.0,97148299,A,G,0,Training
+gnomAD v4.1.0,97148776,T,C,0,Training
+gnomAD v4.1.0,97148816,T,C,0,Training
+gnomAD v4.1.0,97149044,C,T,0,Training
+gnomAD v4.1.0,97149542,C,T,0,Training
+gnomAD v4.1.0,97149694,A,G,0,Training
+gnomAD v4.1.0,97150502,A,G,0,Training
+gnomAD v4.1.0,97151428,C,A,0,Training
+gnomAD v4.1.0,97152233,C,T,0,Training
+gnomAD v4.1.0,97152275,C,T,0,Training
+gnomAD v4.1.0,97152379,A,G,0,Training
+gnomAD v4.1.0,97153256,T,G,0,Training
+gnomAD v4.1.0,97145959,C,T,0,Training
+gnomAD v4.1.0,97134754,G,C,0,Training
+gnomAD v4.1.0,97145751,T,C,0,Training
+gnomAD v4.1.0,97143770,A,G,0,Training
+gnomAD v4.1.0,97136828,G,A,0,Training
+gnomAD v4.1.0,97137170,T,C,0,Training
+gnomAD v4.1.0,97137342,T,C,0,Training
+gnomAD v4.1.0,97137438,A,G,0,Training
+gnomAD v4.1.0,97138123,T,C,0,Training
+gnomAD v4.1.0,97138975,C,T,0,Training
+gnomAD v4.1.0,97140028,T,G,0,Training
+gnomAD v4.1.0,97140295,T,G,0,Training
+gnomAD v4.1.0,97140819,C,T,0,Training
+gnomAD v4.1.0,97140924,C,T,0,Training
+gnomAD v4.1.0,97141208,C,T,0,Training
+gnomAD v4.1.0,97141664,T,C,0,Training
+gnomAD v4.1.0,97142281,G,C,0,Training
+gnomAD v4.1.0,97142891,A,C,0,Training
+gnomAD v4.1.0,97143336,T,C,0,Training
+gnomAD v4.1.0,97144470,G,T,0,Training
+gnomAD v4.1.0,97154030,C,G,0,Training
+gnomAD v4.1.0,97118605,G,A,0,Training
+gnomAD v4.1.0,97117915,T,G,0,Training
+gnomAD v4.1.0,97085925,T,C,0,Training
+gnomAD v4.1.0,97086500,T,C,0,Training
+gnomAD v4.1.0,97086687,G,A,0,Training
+gnomAD v4.1.0,97086756,A,T,0,Training
+gnomAD v4.1.0,97087382,A,C,0,Training
+gnomAD v4.1.0,97087451,A,G,0,Training
+gnomAD v4.1.0,97087572,T,C,0,Training
+gnomAD v4.1.0,97089835,T,G,0,Training
+gnomAD v4.1.0,97091517,T,G,0,Training
+gnomAD v4.1.0,97091628,T,C,0,Training
+gnomAD v4.1.0,97092275,G,C,0,Training
+gnomAD v4.1.0,97092606,T,G,0,Training
+gnomAD v4.1.0,97092812,A,G,0,Training
+gnomAD v4.1.0,97092824,C,G,0,Training
+gnomAD v4.1.0,97093543,A,G,0,Training
+gnomAD v4.1.0,97085881,G,A,0,Training
+gnomAD v4.1.0,97094035,C,G,0,Training
+gnomAD v4.1.0,97085499,T,A,0,Training
+gnomAD v4.1.0,97085064,A,G,0,Training
+gnomAD v4.1.0,97079204,C,G,0,Training
+gnomAD v4.1.0,97079215,T,C,0,Training
+gnomAD v4.1.0,97080644,T,C,0,Training
+gnomAD v4.1.0,97081722,T,C,0,Training
+gnomAD v4.1.0,97081919,T,A,0,Training
+gnomAD v4.1.0,97081974,T,C,0,Training
+gnomAD v4.1.0,97082275,G,A,0,Training
+gnomAD v4.1.0,97082803,C,T,0,Training
+gnomAD v4.1.0,97082883,A,T,0,Training
+gnomAD v4.1.0,97083041,G,A,0,Training
+gnomAD v4.1.0,97084201,A,G,0,Training
+gnomAD v4.1.0,97084441,T,C,0,Training
+gnomAD v4.1.0,97084635,T,C,0,Training
+gnomAD v4.1.0,97084905,G,T,0,Training
+gnomAD v4.1.0,97085023,T,C,0,Training
+gnomAD v4.1.0,97085371,C,T,0,Training
+gnomAD v4.1.0,97118476,T,C,0,Training
+gnomAD v4.1.0,97094083,A,C,0,Training
+gnomAD v4.1.0,97095730,G,A,0,Training
+gnomAD v4.1.0,97109520,G,C,0,Training
+gnomAD v4.1.0,97110238,C,G,0,Training
+gnomAD v4.1.0,97110590,T,A,0,Training
+gnomAD v4.1.0,97110709,T,C,0,Training
+gnomAD v4.1.0,97111274,G,C,0,Training
+gnomAD v4.1.0,97111366,C,T,0,Training
+gnomAD v4.1.0,97111946,T,A,0,Training
+gnomAD v4.1.0,97112985,C,T,0,Training
+gnomAD v4.1.0,97114767,T,C,0,Training
+gnomAD v4.1.0,97115524,C,G,0,Training
+gnomAD v4.1.0,97115893,T,A,0,Training
+gnomAD v4.1.0,97116206,C,T,0,Training
+gnomAD v4.1.0,97116919,T,C,0,Training
+gnomAD v4.1.0,97117088,C,A,0,Training
+gnomAD v4.1.0,97117771,T,C,0,Training
+gnomAD v4.1.0,97109388,C,T,0,Training
+gnomAD v4.1.0,97094167,A,G,0,Training
+gnomAD v4.1.0,97108490,C,A,0,Training
+gnomAD v4.1.0,97106243,A,G,0,Training
+gnomAD v4.1.0,97095786,T,C,0,Training
+gnomAD v4.1.0,97096550,T,C,0,Training
+gnomAD v4.1.0,97096667,C,T,0,Training
+gnomAD v4.1.0,97096856,A,G,0,Training
+gnomAD v4.1.0,97097687,A,C,0,Training
+gnomAD v4.1.0,97099094,C,T,0,Training
+gnomAD v4.1.0,97099173,G,A,0,Training
+gnomAD v4.1.0,97099677,T,C,0,Training
+gnomAD v4.1.0,97101364,A,T,0,Training
+gnomAD v4.1.0,97101978,C,A,0,Training
+gnomAD v4.1.0,97102375,T,C,0,Training
+gnomAD v4.1.0,97102927,G,T,0,Training
+gnomAD v4.1.0,97103988,T,C,0,Training
+gnomAD v4.1.0,97104551,G,C,0,Training
+gnomAD v4.1.0,97105647,G,T,0,Training
+gnomAD v4.1.0,97107113,C,T,0,Training
+gnomAD v4.1.0,97319796,C,T,0,Training
+gnomAD v4.1.0,97154250,G,A,0,Training
+gnomAD v4.1.0,97155431,A,C,0,Training
+gnomAD v4.1.0,97187236,C,T,0,Training
+gnomAD v4.1.0,97187514,C,T,0,Training
+gnomAD v4.1.0,97187613,T,C,0,Training
+gnomAD v4.1.0,97187728,G,A,0,Training
+gnomAD v4.1.0,97187841,T,G,0,Training
+gnomAD v4.1.0,97188246,T,C,0,Training
+gnomAD v4.1.0,97188388,A,G,0,Training
+gnomAD v4.1.0,97188837,G,T,0,Training
+gnomAD v4.1.0,97189239,C,T,0,Training
+gnomAD v4.1.0,97190910,A,T,0,Training
+gnomAD v4.1.0,97191530,T,C,0,Training
+gnomAD v4.1.0,97192839,C,T,0,Training
+gnomAD v4.1.0,97194721,C,T,0,Training
+gnomAD v4.1.0,97195136,A,G,0,Training
+gnomAD v4.1.0,97195197,A,G,0,Training
+gnomAD v4.1.0,97186753,C,G,0,Training
+gnomAD v4.1.0,97195596,G,A,0,Training
+gnomAD v4.1.0,97186444,C,G,0,Training
+gnomAD v4.1.0,97186101,T,C,0,Training
+gnomAD v4.1.0,97183100,T,A,0,Training
+gnomAD v4.1.0,97183102,C,A,0,Training
+gnomAD v4.1.0,97183103,C,A,0,Training
+gnomAD v4.1.0,97183105,T,A,0,Training
+gnomAD v4.1.0,97183262,C,T,0,Training
+gnomAD v4.1.0,97183316,T,A,0,Training
+gnomAD v4.1.0,97183479,C,A,0,Training
+gnomAD v4.1.0,97183502,C,T,0,Training
+gnomAD v4.1.0,97183653,G,T,0,Training
+gnomAD v4.1.0,97183878,G,A,0,Training
+gnomAD v4.1.0,97184539,C,T,0,Training
+gnomAD v4.1.0,97185442,T,C,0,Training
+gnomAD v4.1.0,97185613,T,G,0,Training
+gnomAD v4.1.0,97186011,T,C,0,Training
+gnomAD v4.1.0,97186013,C,A,0,Training
+gnomAD v4.1.0,97186104,C,T,0,Training
+gnomAD v4.1.0,97182991,T,C,0,Training
+gnomAD v4.1.0,97195636,A,G,0,Training
+gnomAD v4.1.0,97195640,A,G,0,Training
+gnomAD v4.1.0,97203676,A,C,0,Training
+gnomAD v4.1.0,97203819,G,A,0,Training
+gnomAD v4.1.0,97203847,T,A,0,Training
+gnomAD v4.1.0,97204478,T,A,0,Training
+gnomAD v4.1.0,97204617,G,A,0,Training
+gnomAD v4.1.0,97204769,C,T,0,Training
+gnomAD v4.1.0,97205085,C,T,0,Training
+gnomAD v4.1.0,97206687,T,A,0,Training
+gnomAD v4.1.0,97206716,G,A,0,Training
+gnomAD v4.1.0,97207256,T,C,0,Training
+gnomAD v4.1.0,97207282,T,C,0,Training
+gnomAD v4.1.0,97207517,T,C,0,Training
+gnomAD v4.1.0,97207703,C,G,0,Training
+gnomAD v4.1.0,97207827,T,C,0,Training
+gnomAD v4.1.0,97207848,C,A,0,Training
+gnomAD v4.1.0,97203675,A,C,0,Training
+gnomAD v4.1.0,97195638,A,G,0,Training
+gnomAD v4.1.0,97203654,G,T,0,Training
+gnomAD v4.1.0,97202665,T,C,0,Training
+gnomAD v4.1.0,97195642,A,G,0,Training
+gnomAD v4.1.0,97195644,A,G,0,Training
+gnomAD v4.1.0,97195646,A,G,0,Training
+gnomAD v4.1.0,97195648,A,G,0,Training
+gnomAD v4.1.0,97195650,A,G,0,Training
+gnomAD v4.1.0,97195658,A,G,0,Training
+gnomAD v4.1.0,97195660,A,G,0,Training
+gnomAD v4.1.0,97197974,A,C,0,Training
+gnomAD v4.1.0,97198354,A,G,0,Training
+gnomAD v4.1.0,97199005,C,T,0,Training
+gnomAD v4.1.0,97199021,C,T,0,Training
+gnomAD v4.1.0,97199098,C,A,0,Training
+gnomAD v4.1.0,97199200,G,C,0,Training
+gnomAD v4.1.0,97200550,G,T,0,Training
+gnomAD v4.1.0,97201687,C,T,0,Training
+gnomAD v4.1.0,97203344,C,A,0,Training
+gnomAD v4.1.0,97154759,G,C,0,Training
+gnomAD v4.1.0,97182934,G,C,0,Training
+gnomAD v4.1.0,97182313,T,A,0,Training
+gnomAD v4.1.0,97162987,G,C,0,Training
+gnomAD v4.1.0,97163235,G,T,0,Training
+gnomAD v4.1.0,97163278,T,G,0,Training
+gnomAD v4.1.0,97164566,C,A,0,Training
+gnomAD v4.1.0,97165566,A,T,0,Training
+gnomAD v4.1.0,97165674,C,T,0,Training
+gnomAD v4.1.0,97165851,C,A,0,Training
+gnomAD v4.1.0,97166393,C,T,0,Training
+gnomAD v4.1.0,97166742,T,G,0,Training
+gnomAD v4.1.0,97167444,C,T,0,Training
+gnomAD v4.1.0,97169325,T,C,0,Training
+gnomAD v4.1.0,97169656,A,C,0,Training
+gnomAD v4.1.0,97169882,C,A,0,Training
+gnomAD v4.1.0,97170274,T,C,0,Training
+gnomAD v4.1.0,97170780,A,C,0,Training
+gnomAD v4.1.0,97162128,G,A,0,Training
+gnomAD v4.1.0,97170894,C,T,0,Training
+gnomAD v4.1.0,97161869,A,G,0,Training
+gnomAD v4.1.0,97161677,T,C,0,Training
+gnomAD v4.1.0,97155648,C,A,0,Training
+gnomAD v4.1.0,97155803,T,C,0,Training
+gnomAD v4.1.0,97155881,G,A,0,Training
+gnomAD v4.1.0,97156050,T,C,0,Training
+gnomAD v4.1.0,97156355,G,A,0,Training
+gnomAD v4.1.0,97156537,C,A,0,Training
+gnomAD v4.1.0,97156691,C,T,0,Training
+gnomAD v4.1.0,97156710,T,G,0,Training
+gnomAD v4.1.0,97157283,T,A,0,Training
+gnomAD v4.1.0,97157358,C,T,0,Training
+gnomAD v4.1.0,97158252,C,T,0,Training
+gnomAD v4.1.0,97158297,C,T,0,Training
+gnomAD v4.1.0,97159642,T,C,0,Training
+gnomAD v4.1.0,97160550,G,A,0,Training
+gnomAD v4.1.0,97161600,T,C,0,Training
+gnomAD v4.1.0,97161840,C,T,0,Training
+gnomAD v4.1.0,97182377,C,G,0,Training
+gnomAD v4.1.0,97171410,C,G,0,Training
+gnomAD v4.1.0,97172685,A,C,0,Training
+gnomAD v4.1.0,97177906,C,T,0,Training
+gnomAD v4.1.0,97179168,C,T,0,Training
+gnomAD v4.1.0,97179721,A,G,0,Training
+gnomAD v4.1.0,97179757,T,C,0,Training
+gnomAD v4.1.0,97180051,C,T,0,Training
+gnomAD v4.1.0,97180423,T,C,0,Training
+gnomAD v4.1.0,97180575,A,T,0,Training
+gnomAD v4.1.0,97180676,T,A,0,Training
+gnomAD v4.1.0,97180687,A,T,0,Training
+gnomAD v4.1.0,97180863,C,T,0,Training
+gnomAD v4.1.0,97180887,T,C,0,Training
+gnomAD v4.1.0,97181061,A,G,0,Training
+gnomAD v4.1.0,97181782,C,T,0,Training
+gnomAD v4.1.0,97181918,A,G,0,Training
+gnomAD v4.1.0,97182260,G,T,0,Training
+gnomAD v4.1.0,97177133,T,A,0,Training
+gnomAD v4.1.0,97172571,C,T,0,Training
+gnomAD v4.1.0,97177128,C,T,0,Training
+gnomAD v4.1.0,97176407,C,G,0,Training
+gnomAD v4.1.0,97172994,G,A,0,Training
+gnomAD v4.1.0,97173166,A,G,0,Training
+gnomAD v4.1.0,97173233,C,T,0,Training
+gnomAD v4.1.0,97173235,C,T,0,Training
+gnomAD v4.1.0,97173243,T,C,0,Training
+gnomAD v4.1.0,97173291,T,C,0,Training
+gnomAD v4.1.0,97173305,T,C,0,Training
+gnomAD v4.1.0,97173567,A,T,0,Training
+gnomAD v4.1.0,97173990,T,C,0,Training
+gnomAD v4.1.0,97174878,G,A,0,Training
+gnomAD v4.1.0,97175007,T,C,0,Training
+gnomAD v4.1.0,97175117,G,A,0,Training
+gnomAD v4.1.0,97175622,G,A,0,Training
+gnomAD v4.1.0,97175880,G,A,0,Training
+gnomAD v4.1.0,97176215,G,A,0,Training
+gnomAD v4.1.0,97176786,G,T,0,Training
+gnomAD v4.1.0,97319807,G,A,0,Training
+gnomAD v4.1.0,97292538,G,A,0,Training
+gnomAD v4.1.0,97320183,T,C,0,Training
+gnomAD v4.1.0,97425605,G,T,0,Training
+gnomAD v4.1.0,97425992,T,C,0,Training
+gnomAD v4.1.0,97427302,T,C,0,Training
+gnomAD v4.1.0,97428419,T,A,0,Training
+gnomAD v4.1.0,97428479,G,T,0,Training
+gnomAD v4.1.0,97429063,T,C,0,Training
+gnomAD v4.1.0,97430206,T,C,0,Training
+gnomAD v4.1.0,97430592,A,G,0,Training
+gnomAD v4.1.0,97430721,T,G,0,Training
+gnomAD v4.1.0,97430933,A,G,0,Training
+gnomAD v4.1.0,97431175,T,C,0,Training
+gnomAD v4.1.0,97431309,T,C,0,Training
+gnomAD v4.1.0,97431693,T,C,0,Training
+gnomAD v4.1.0,97432255,T,G,0,Training
+gnomAD v4.1.0,97432676,T,C,0,Training
+gnomAD v4.1.0,97424791,C,T,0,Training
+gnomAD v4.1.0,97433004,A,C,0,Training
+gnomAD v4.1.0,97422731,T,C,0,Training
+gnomAD v4.1.0,97421578,C,T,0,Training
+gnomAD v4.1.0,97413710,A,G,0,Training
+gnomAD v4.1.0,97414370,G,T,0,Training
+gnomAD v4.1.0,97415327,A,G,0,Training
+gnomAD v4.1.0,97416103,T,C,0,Training
+gnomAD v4.1.0,97416196,G,A,0,Training
+gnomAD v4.1.0,97417377,G,A,0,Training
+gnomAD v4.1.0,97417691,G,A,0,Training
+gnomAD v4.1.0,97417845,C,T,0,Training
+gnomAD v4.1.0,97418667,A,C,0,Training
+gnomAD v4.1.0,97419484,C,T,0,Training
+gnomAD v4.1.0,97419644,T,C,0,Training
+gnomAD v4.1.0,97419693,A,T,0,Training
+gnomAD v4.1.0,97420324,G,T,0,Training
+gnomAD v4.1.0,97420615,T,C,0,Training
+gnomAD v4.1.0,97421291,C,T,0,Training
+gnomAD v4.1.0,97421858,T,C,0,Training
+gnomAD v4.1.0,97413706,T,C,0,Training
+gnomAD v4.1.0,97434996,A,T,0,Training
+gnomAD v4.1.0,97437034,T,G,0,Training
+gnomAD v4.1.0,97449657,T,C,0,Training
+gnomAD v4.1.0,97450753,G,C,0,Training
+gnomAD v4.1.0,97452581,T,A,0,Training
+gnomAD v4.1.0,97452750,C,T,0,Training
+gnomAD v4.1.0,97455190,T,C,0,Training
+gnomAD v4.1.0,97455400,T,C,0,Training
+gnomAD v4.1.0,97455421,C,T,0,Training
+gnomAD v4.1.0,97455786,C,A,0,Training
+gnomAD v4.1.0,97455878,C,A,0,Training
+gnomAD v4.1.0,97457218,T,C,0,Training
+gnomAD v4.1.0,97457943,T,A,0,Training
+gnomAD v4.1.0,97459497,C,T,0,Training
+gnomAD v4.1.0,97461283,G,A,0,Training
+gnomAD v4.1.0,97462009,T,G,0,Training
+gnomAD v4.1.0,97463393,T,C,0,Training
+gnomAD v4.1.0,97449250,C,A,0,Training
+gnomAD v4.1.0,97436015,G,T,0,Training
+gnomAD v4.1.0,97447903,T,A,0,Training
+gnomAD v4.1.0,97446779,G,T,0,Training
+gnomAD v4.1.0,97437234,A,T,0,Training
+gnomAD v4.1.0,97437555,T,C,0,Training
+gnomAD v4.1.0,97438027,A,G,0,Training
+gnomAD v4.1.0,97438147,C,T,0,Training
+gnomAD v4.1.0,97438149,G,A,0,Training
+gnomAD v4.1.0,97439224,T,C,0,Training
+gnomAD v4.1.0,97439613,G,C,0,Training
+gnomAD v4.1.0,97439704,C,T,0,Training
+gnomAD v4.1.0,97441318,A,G,0,Training
+gnomAD v4.1.0,97442197,C,T,0,Training
+gnomAD v4.1.0,97442338,T,G,0,Training
+gnomAD v4.1.0,97442688,G,C,0,Training
+gnomAD v4.1.0,97443322,T,G,0,Training
+gnomAD v4.1.0,97443695,C,T,0,Training
+gnomAD v4.1.0,97446500,C,T,0,Training
+gnomAD v4.1.0,97447165,G,A,0,Training
+gnomAD v4.1.0,97463420,T,G,0,Training
+gnomAD v4.1.0,97413605,G,A,0,Training
+gnomAD v4.1.0,97413439,C,T,0,Training
+gnomAD v4.1.0,97402752,T,C,0,Training
+gnomAD v4.1.0,97403634,C,T,0,Training
+gnomAD v4.1.0,97403643,C,T,0,Training
+gnomAD v4.1.0,97404172,T,C,0,Training
+gnomAD v4.1.0,97404173,C,T,0,Training
+gnomAD v4.1.0,97404182,A,T,0,Training
+gnomAD v4.1.0,97404290,C,G,0,Training
+gnomAD v4.1.0,97404297,T,C,0,Training
+gnomAD v4.1.0,97404522,T,C,0,Training
+gnomAD v4.1.0,97404702,C,T,0,Training
+gnomAD v4.1.0,97404759,G,A,0,Training
+gnomAD v4.1.0,97404876,G,A,0,Training
+gnomAD v4.1.0,97405035,C,T,0,Training
+gnomAD v4.1.0,97405320,T,C,0,Training
+gnomAD v4.1.0,97405800,A,T,0,Training
+gnomAD v4.1.0,97402169,G,T,0,Training
+gnomAD v4.1.0,97405853,T,C,0,Training
+gnomAD v4.1.0,97401850,T,C,0,Training
+gnomAD v4.1.0,97399079,G,A,0,Training
+gnomAD v4.1.0,97399315,G,T,0,Training
+gnomAD v4.1.0,97399765,T,A,0,Training
+gnomAD v4.1.0,97400087,T,C,0,Training
+gnomAD v4.1.0,97400378,G,A,0,Training
+gnomAD v4.1.0,97400863,T,C,0,Training
+gnomAD v4.1.0,97400988,G,C,0,Training
+gnomAD v4.1.0,97401163,G,T,0,Training
+gnomAD v4.1.0,97401225,C,A,0,Training
+gnomAD v4.1.0,97401301,C,T,0,Training
+gnomAD v4.1.0,97401312,T,G,0,Training
+gnomAD v4.1.0,97401336,C,T,0,Training
+gnomAD v4.1.0,97401587,T,C,0,Training
+gnomAD v4.1.0,97401642,G,A,0,Training
+gnomAD v4.1.0,97401756,T,C,0,Training
+gnomAD v4.1.0,97401877,A,G,0,Training
+gnomAD v4.1.0,97413527,G,C,0,Training
+gnomAD v4.1.0,97405899,A,T,0,Training
+gnomAD v4.1.0,97406289,T,A,0,Training
+gnomAD v4.1.0,97409107,T,C,0,Training
+gnomAD v4.1.0,97409515,T,G,0,Training
+gnomAD v4.1.0,97409523,T,C,0,Training
+gnomAD v4.1.0,97409644,T,A,0,Training
+gnomAD v4.1.0,97320033,T,C,0,Training
+gnomAD v4.1.0,97409972,A,G,0,Training
+gnomAD v4.1.0,97410114,G,T,0,Training
+gnomAD v4.1.0,97410816,C,T,0,Training
+gnomAD v4.1.0,97410967,G,C,0,Training
+gnomAD v4.1.0,97411492,A,G,0,Training
+gnomAD v4.1.0,97411765,T,G,0,Training
+gnomAD v4.1.0,97412512,C,T,0,Training
+gnomAD v4.1.0,97412887,C,A,0,Training
+gnomAD v4.1.0,97412905,G,A,0,Training
+gnomAD v4.1.0,97413009,A,T,0,Training
+gnomAD v4.1.0,97409036,A,G,0,Training
+gnomAD v4.1.0,97406204,C,G,0,Training
+gnomAD v4.1.0,97408669,C,T,0,Training
+gnomAD v4.1.0,97408518,G,C,0,Training
+gnomAD v4.1.0,97406290,A,T,0,Training
+gnomAD v4.1.0,97406291,A,T,0,Training
+gnomAD v4.1.0,97406493,A,G,0,Training
+gnomAD v4.1.0,97406560,A,C,0,Training
+gnomAD v4.1.0,97406663,C,T,0,Training
+gnomAD v4.1.0,97406664,G,T,0,Training
+gnomAD v4.1.0,97406866,A,G,0,Training
+gnomAD v4.1.0,97407099,A,C,0,Training
+gnomAD v4.1.0,97407451,T,C,0,Training
+gnomAD v4.1.0,97407596,T,C,0,Training
+gnomAD v4.1.0,97407746,A,G,0,Training
+gnomAD v4.1.0,97407834,T,C,0,Training
+gnomAD v4.1.0,97408075,A,G,0,Training
+gnomAD v4.1.0,97408245,T,C,0,Training
+gnomAD v4.1.0,97408270,C,G,0,Training
+gnomAD v4.1.0,97408668,T,A,0,Training
+gnomAD v4.1.0,97399059,C,T,0,Training
+gnomAD v4.1.0,97463856,G,T,0,Training
+gnomAD v4.1.0,97466039,C,T,0,Training
+gnomAD v4.1.0,97510119,A,C,0,Training
+gnomAD v4.1.0,97510144,C,T,0,Training
+gnomAD v4.1.0,97511112,A,G,0,Training
+gnomAD v4.1.0,97512215,G,C,0,Training
+gnomAD v4.1.0,97512743,C,T,0,Training
+gnomAD v4.1.0,97513761,T,C,0,Training
+gnomAD v4.1.0,97514119,C,G,0,Training
+gnomAD v4.1.0,97514170,G,A,0,Training
+gnomAD v4.1.0,97515316,C,T,0,Training
+gnomAD v4.1.0,97516150,C,T,0,Training
+gnomAD v4.1.0,97518547,C,A,0,Training
+gnomAD v4.1.0,97518680,A,C,0,Training
+gnomAD v4.1.0,97518928,C,T,0,Training
+gnomAD v4.1.0,97519658,G,C,0,Training
+gnomAD v4.1.0,97520410,C,G,0,Training
+gnomAD v4.1.0,97509905,G,A,0,Training
+gnomAD v4.1.0,97520574,T,C,0,Training
+gnomAD v4.1.0,97509103,G,A,0,Training
+gnomAD v4.1.0,97508687,T,C,0,Training
+gnomAD v4.1.0,97503059,A,G,0,Training
+gnomAD v4.1.0,97503201,T,A,0,Training
+gnomAD v4.1.0,97503506,A,G,0,Training
+gnomAD v4.1.0,97503742,A,G,0,Training
+gnomAD v4.1.0,97504284,G,C,0,Training
+gnomAD v4.1.0,97504890,C,G,0,Training
+gnomAD v4.1.0,97505062,G,A,0,Training
+gnomAD v4.1.0,97505507,T,A,0,Training
+gnomAD v4.1.0,97505659,C,T,0,Training
+gnomAD v4.1.0,97505696,T,C,0,Training
+gnomAD v4.1.0,97505884,G,A,0,Training
+gnomAD v4.1.0,97507130,G,A,0,Training
+gnomAD v4.1.0,97507595,T,C,0,Training
+gnomAD v4.1.0,97508335,A,G,0,Training
+gnomAD v4.1.0,97508678,C,T,0,Training
+gnomAD v4.1.0,97508688,A,G,0,Training
+gnomAD v4.1.0,97502924,C,G,0,Training
+gnomAD v4.1.0,97520811,C,A,0,Training
+gnomAD v4.1.0,97521482,C,T,0,Training
+gnomAD v4.1.0,97529588,G,C,0,Training
+gnomAD v4.1.0,97530373,A,G,0,Training
+gnomAD v4.1.0,97530481,G,T,0,Training
+gnomAD v4.1.0,97530898,G,A,0,Training
+gnomAD v4.1.0,97531241,G,C,0,Training
+gnomAD v4.1.0,97532089,A,T,0,Training
+gnomAD v4.1.0,97532921,T,G,0,Training
+gnomAD v4.1.0,97533143,C,T,0,Training
+gnomAD v4.1.0,97533178,C,T,0,Training
+gnomAD v4.1.0,97533819,C,T,0,Training
+gnomAD v4.1.0,97533888,A,C,0,Training
+gnomAD v4.1.0,97534131,T,C,0,Training
+gnomAD v4.1.0,97535305,A,G,0,Training
+gnomAD v4.1.0,97535398,C,T,0,Training
+gnomAD v4.1.0,97535833,C,A,0,Training
+gnomAD v4.1.0,97529438,A,T,0,Training
+gnomAD v4.1.0,97520990,T,C,0,Training
+gnomAD v4.1.0,97527373,A,G,0,Training
+gnomAD v4.1.0,97526949,C,T,0,Training
+gnomAD v4.1.0,97521860,C,A,0,Training
+gnomAD v4.1.0,97522513,T,G,0,Training
+gnomAD v4.1.0,97522644,G,A,0,Training
+gnomAD v4.1.0,97524195,C,T,0,Training
+gnomAD v4.1.0,97524304,A,T,0,Training
+gnomAD v4.1.0,97525019,T,C,0,Training
+gnomAD v4.1.0,97525465,G,A,0,Training
+gnomAD v4.1.0,97525663,A,G,0,Training
+gnomAD v4.1.0,97525791,T,A,0,Training
+gnomAD v4.1.0,97525978,A,T,0,Training
+gnomAD v4.1.0,97526050,A,C,0,Training
+gnomAD v4.1.0,97526389,A,G,0,Training
+gnomAD v4.1.0,97526701,C,T,0,Training
+gnomAD v4.1.0,97526833,G,T,0,Training
+gnomAD v4.1.0,97526909,A,G,0,Training
+gnomAD v4.1.0,97527323,T,C,0,Training
+gnomAD v4.1.0,97463902,G,A,0,Training
+gnomAD v4.1.0,97502827,G,T,0,Training
+gnomAD v4.1.0,97501436,G,A,0,Training
+gnomAD v4.1.0,97478503,G,T,0,Training
+gnomAD v4.1.0,97478785,G,A,0,Training
+gnomAD v4.1.0,97479736,G,A,0,Training
+gnomAD v4.1.0,97480237,A,G,0,Training
+gnomAD v4.1.0,97480485,T,G,0,Training
+gnomAD v4.1.0,97480905,A,G,0,Training
+gnomAD v4.1.0,97481284,C,T,0,Training
+gnomAD v4.1.0,97481623,C,G,0,Training
+gnomAD v4.1.0,97482327,C,T,0,Training
+gnomAD v4.1.0,97482458,G,A,0,Training
+gnomAD v4.1.0,97483819,A,C,0,Training
+gnomAD v4.1.0,97483875,A,C,0,Training
+gnomAD v4.1.0,97484179,C,T,0,Training
+gnomAD v4.1.0,97484478,G,A,0,Training
+gnomAD v4.1.0,97485346,A,C,0,Training
+gnomAD v4.1.0,97478494,G,T,0,Training
+gnomAD v4.1.0,97485378,G,T,0,Training
+gnomAD v4.1.0,97477781,C,T,0,Training
+gnomAD v4.1.0,97477632,A,G,0,Training
+gnomAD v4.1.0,97466700,T,C,0,Training
+gnomAD v4.1.0,97466766,C,T,0,Training
+gnomAD v4.1.0,97467659,G,A,0,Training
+gnomAD v4.1.0,97469429,G,A,0,Training
+gnomAD v4.1.0,97469954,T,C,0,Training
+gnomAD v4.1.0,97471314,A,G,0,Training
+gnomAD v4.1.0,97471333,C,A,0,Training
+gnomAD v4.1.0,97471513,G,A,0,Training
+gnomAD v4.1.0,97471838,T,C,0,Training
+gnomAD v4.1.0,97472835,A,G,0,Training
+gnomAD v4.1.0,97473128,T,C,0,Training
+gnomAD v4.1.0,97474614,A,C,0,Training
+gnomAD v4.1.0,97474675,T,C,0,Training
+gnomAD v4.1.0,97474787,G,A,0,Training
+gnomAD v4.1.0,97475929,A,G,0,Training
+gnomAD v4.1.0,97477646,C,T,0,Training
+gnomAD v4.1.0,97502427,A,C,0,Training
+gnomAD v4.1.0,97485550,A,C,0,Training
+gnomAD v4.1.0,97486370,T,C,0,Training
+gnomAD v4.1.0,97492552,G,A,0,Training
+gnomAD v4.1.0,97493926,T,C,0,Training
+gnomAD v4.1.0,97495650,T,C,0,Training
+gnomAD v4.1.0,97496482,A,C,0,Training
+gnomAD v4.1.0,97496987,G,C,0,Training
+gnomAD v4.1.0,97497423,C,T,0,Training
+gnomAD v4.1.0,97497469,G,C,0,Training
+gnomAD v4.1.0,97497479,T,G,0,Training
+gnomAD v4.1.0,97497529,C,A,0,Training
+gnomAD v4.1.0,97498351,T,C,0,Training
+gnomAD v4.1.0,97498363,C,T,0,Training
+gnomAD v4.1.0,97498566,A,G,0,Training
+gnomAD v4.1.0,97498639,A,T,0,Training
+gnomAD v4.1.0,97498885,C,T,0,Training
+gnomAD v4.1.0,97500649,C,T,0,Training
+gnomAD v4.1.0,97492223,T,A,0,Training
+gnomAD v4.1.0,97485969,C,A,0,Training
+gnomAD v4.1.0,97491168,C,T,0,Training
+gnomAD v4.1.0,97490452,C,T,0,Training
+gnomAD v4.1.0,97486413,T,A,0,Training
+gnomAD v4.1.0,97486852,C,T,0,Training
+gnomAD v4.1.0,97488085,G,A,0,Training
+gnomAD v4.1.0,97488164,T,A,0,Training
+gnomAD v4.1.0,97488196,T,G,0,Training
+gnomAD v4.1.0,97488390,T,G,0,Training
+gnomAD v4.1.0,97488620,C,G,0,Training
+gnomAD v4.1.0,97488716,T,C,0,Training
+gnomAD v4.1.0,97488762,C,T,0,Training
+gnomAD v4.1.0,97488847,G,C,0,Training
+gnomAD v4.1.0,97489033,A,G,0,Training
+gnomAD v4.1.0,97489577,A,G,0,Training
+gnomAD v4.1.0,97489717,G,A,0,Training
+gnomAD v4.1.0,97490163,A,C,0,Training
+gnomAD v4.1.0,97490269,A,T,0,Training
+gnomAD v4.1.0,97490924,T,A,0,Training
+gnomAD v4.1.0,97398974,T,G,0,Training
+gnomAD v4.1.0,97409792,T,C,0,Training
+gnomAD v4.1.0,97398726,T,A,0,Training
+gnomAD v4.1.0,97353105,A,G,0,Training
+gnomAD v4.1.0,97353849,A,G,0,Training
+gnomAD v4.1.0,97354111,C,G,0,Training
+gnomAD v4.1.0,97355331,T,C,0,Training
+gnomAD v4.1.0,97355525,A,G,0,Training
+gnomAD v4.1.0,97355746,G,A,0,Training
+gnomAD v4.1.0,97357213,G,C,0,Training
+gnomAD v4.1.0,97357967,C,T,0,Training
+gnomAD v4.1.0,97358196,T,C,0,Training
+gnomAD v4.1.0,97358197,G,T,0,Training
+gnomAD v4.1.0,97359073,G,T,0,Training
+gnomAD v4.1.0,97359289,C,G,0,Training
+gnomAD v4.1.0,97359667,A,G,0,Training
+gnomAD v4.1.0,97360464,T,C,0,Training
+gnomAD v4.1.0,97360781,A,C,0,Training
+gnomAD v4.1.0,97351208,A,G,0,Training
+gnomAD v4.1.0,97360861,C,T,0,Training
+gnomAD v4.1.0,97351020,G,T,0,Training
+gnomAD v4.1.0,97349682,A,T,0,Training
+gnomAD v4.1.0,97345051,T,C,0,Training
+gnomAD v4.1.0,97345398,C,T,0,Training
+gnomAD v4.1.0,97345589,G,A,0,Training
+gnomAD v4.1.0,97345800,C,G,0,Training
+gnomAD v4.1.0,97345859,C,A,0,Training
+gnomAD v4.1.0,97346018,A,C,0,Training
+gnomAD v4.1.0,97346376,G,A,0,Training
+gnomAD v4.1.0,97347056,A,C,0,Training
+gnomAD v4.1.0,97347335,A,G,0,Training
+gnomAD v4.1.0,97347504,T,C,0,Training
+gnomAD v4.1.0,97398920,T,G,0,Training
+gnomAD v4.1.0,97349122,T,C,0,Training
+gnomAD v4.1.0,97349150,T,C,0,Training
+gnomAD v4.1.0,97349157,A,G,0,Training
+gnomAD v4.1.0,97349492,G,T,0,Training
+gnomAD v4.1.0,97349804,T,C,0,Training
+gnomAD v4.1.0,97344143,T,C,0,Training
+gnomAD v4.1.0,97360866,C,T,0,Training
+gnomAD v4.1.0,97360911,A,T,0,Training
+gnomAD v4.1.0,97365272,C,T,0,Training
+gnomAD v4.1.0,97365314,G,T,0,Training
+gnomAD v4.1.0,97365343,A,G,0,Training
+gnomAD v4.1.0,97365413,C,T,0,Training
+gnomAD v4.1.0,97365453,C,T,0,Training
+gnomAD v4.1.0,97365509,T,C,0,Training
+gnomAD v4.1.0,97366209,T,C,0,Training
+gnomAD v4.1.0,97366476,T,C,0,Training
+gnomAD v4.1.0,97366482,A,G,0,Training
+gnomAD v4.1.0,97366942,T,C,0,Training
+gnomAD v4.1.0,97367180,G,A,0,Training
+gnomAD v4.1.0,97367283,T,A,0,Training
+gnomAD v4.1.0,97367284,A,T,0,Training
+gnomAD v4.1.0,97368362,T,C,0,Training
+gnomAD v4.1.0,97368463,C,T,0,Training
+gnomAD v4.1.0,97365165,A,T,0,Training
+gnomAD v4.1.0,97360878,T,C,0,Training
+gnomAD v4.1.0,97365103,G,T,0,Training
+gnomAD v4.1.0,97364799,C,T,0,Training
+gnomAD v4.1.0,97361099,A,G,0,Training
+gnomAD v4.1.0,97361690,T,C,0,Training
+gnomAD v4.1.0,97361964,C,T,0,Training
+gnomAD v4.1.0,97362107,C,G,0,Training
+gnomAD v4.1.0,97362323,A,C,0,Training
+gnomAD v4.1.0,97362465,A,G,0,Training
+gnomAD v4.1.0,97362889,A,G,0,Training
+gnomAD v4.1.0,97362938,G,C,0,Training
+gnomAD v4.1.0,97363012,G,A,0,Training
+gnomAD v4.1.0,97363028,A,G,0,Training
+gnomAD v4.1.0,97363048,T,C,0,Training
+gnomAD v4.1.0,97363338,C,T,0,Training
+gnomAD v4.1.0,97364171,T,C,0,Training
+gnomAD v4.1.0,97364208,T,A,0,Training
+gnomAD v4.1.0,97364255,A,G,0,Training
+gnomAD v4.1.0,97364990,T,C,0,Training
+gnomAD v4.1.0,97368472,G,A,0,Training
+gnomAD v4.1.0,97343694,A,G,0,Training
+gnomAD v4.1.0,97340986,C,G,0,Training
+gnomAD v4.1.0,97323420,A,G,0,Training
+gnomAD v4.1.0,97323526,A,G,0,Training
+gnomAD v4.1.0,97323893,G,A,0,Training
+gnomAD v4.1.0,97324138,C,A,0,Training
+gnomAD v4.1.0,97324394,G,T,0,Training
+gnomAD v4.1.0,97325249,C,T,0,Training
+gnomAD v4.1.0,97325684,G,C,0,Training
+gnomAD v4.1.0,97325951,A,T,0,Training
+gnomAD v4.1.0,97326854,C,T,0,Training
+gnomAD v4.1.0,97327137,A,G,0,Training
+gnomAD v4.1.0,97327312,C,T,0,Training
+gnomAD v4.1.0,97328219,T,G,0,Training
+gnomAD v4.1.0,97328709,C,A,0,Training
+gnomAD v4.1.0,97329351,A,G,0,Training
+gnomAD v4.1.0,97329417,A,T,0,Training
+gnomAD v4.1.0,97323392,G,A,0,Training
+gnomAD v4.1.0,97329439,T,C,0,Training
+gnomAD v4.1.0,97323366,G,A,0,Training
+gnomAD v4.1.0,97323254,T,A,0,Training
+gnomAD v4.1.0,97320308,C,T,0,Training
+gnomAD v4.1.0,97320736,T,C,0,Training
+gnomAD v4.1.0,97321069,A,T,0,Training
+gnomAD v4.1.0,97321229,C,A,0,Training
+gnomAD v4.1.0,97321268,A,T,0,Training
+gnomAD v4.1.0,97321512,T,C,0,Training
+gnomAD v4.1.0,97321598,G,A,0,Training
+gnomAD v4.1.0,97321643,A,C,0,Training
+gnomAD v4.1.0,97321784,C,T,0,Training
+gnomAD v4.1.0,97322005,G,A,0,Training
+gnomAD v4.1.0,97322140,C,T,0,Training
+gnomAD v4.1.0,97322154,C,T,0,Training
+gnomAD v4.1.0,97322834,A,T,0,Training
+gnomAD v4.1.0,97323080,C,T,0,Training
+gnomAD v4.1.0,97323135,T,A,0,Training
+gnomAD v4.1.0,97323340,A,G,0,Training
+gnomAD v4.1.0,97341779,A,G,0,Training
+gnomAD v4.1.0,97329461,T,C,0,Training
+gnomAD v4.1.0,97329498,G,A,0,Training
+gnomAD v4.1.0,97336509,G,A,0,Training
+gnomAD v4.1.0,97336545,C,T,0,Training
+gnomAD v4.1.0,97337068,A,G,0,Training
+gnomAD v4.1.0,97337076,A,G,0,Training
+gnomAD v4.1.0,97337083,A,G,0,Training
+gnomAD v4.1.0,97337119,T,C,0,Training
+gnomAD v4.1.0,97337177,C,T,0,Training
+gnomAD v4.1.0,97337280,C,T,0,Training
+gnomAD v4.1.0,97337795,G,A,0,Training
+gnomAD v4.1.0,97338038,C,A,0,Training
+gnomAD v4.1.0,97338168,T,C,0,Training
+gnomAD v4.1.0,97338443,T,A,0,Training
+gnomAD v4.1.0,97338991,T,C,0,Training
+gnomAD v4.1.0,97340568,C,T,0,Training
+gnomAD v4.1.0,97340769,C,T,0,Training
+gnomAD v4.1.0,97336270,C,T,0,Training
+gnomAD v4.1.0,97329473,G,A,0,Training
+gnomAD v4.1.0,97335954,G,A,0,Training
+gnomAD v4.1.0,97335880,C,G,0,Training
+gnomAD v4.1.0,97329499,C,A,0,Training
+gnomAD v4.1.0,97329658,C,T,0,Training
+gnomAD v4.1.0,97329945,T,A,0,Training
+gnomAD v4.1.0,97329967,C,T,0,Training
+gnomAD v4.1.0,97332414,A,C,0,Training
+gnomAD v4.1.0,97332507,C,T,0,Training
+gnomAD v4.1.0,97332630,A,G,0,Training
+gnomAD v4.1.0,97332999,T,G,0,Training
+gnomAD v4.1.0,97333322,A,T,0,Training
+gnomAD v4.1.0,97333351,C,T,0,Training
+gnomAD v4.1.0,97333653,C,T,0,Training
+gnomAD v4.1.0,97333989,C,T,0,Training
+gnomAD v4.1.0,97334677,G,T,0,Training
+gnomAD v4.1.0,97335398,T,C,0,Training
+gnomAD v4.1.0,97335581,A,G,0,Training
+gnomAD v4.1.0,97335944,C,T,0,Training
+gnomAD v4.1.0,97368699,T,C,0,Training
+gnomAD v4.1.0,97349088,A,G,0,Training
+gnomAD v4.1.0,97369349,A,C,0,Training
+gnomAD v4.1.0,97390480,T,A,0,Training
+gnomAD v4.1.0,97390931,T,G,0,Training
+gnomAD v4.1.0,97391046,C,T,0,Training
+gnomAD v4.1.0,97391175,C,T,0,Training
+gnomAD v4.1.0,97391390,C,T,0,Training
+gnomAD v4.1.0,97391429,G,C,0,Training
+gnomAD v4.1.0,97391434,T,G,0,Training
+gnomAD v4.1.0,97391505,T,C,0,Training
+gnomAD v4.1.0,97391589,G,T,0,Training
+gnomAD v4.1.0,97391983,A,C,0,Training
+gnomAD v4.1.0,97392132,G,A,0,Training
+gnomAD v4.1.0,97392205,T,C,0,Training
+gnomAD v4.1.0,97392346,C,T,0,Training
+gnomAD v4.1.0,97392399,T,C,0,Training
+gnomAD v4.1.0,97392407,G,T,0,Training
+gnomAD v4.1.0,97390351,C,T,0,Training
+gnomAD v4.1.0,97392492,G,A,0,Training
+gnomAD v4.1.0,97390265,G,A,0,Training
+gnomAD v4.1.0,97390051,A,G,0,Training
+gnomAD v4.1.0,97386475,T,C,0,Training
+gnomAD v4.1.0,97386702,A,C,0,Training
+gnomAD v4.1.0,97386798,T,A,0,Training
+gnomAD v4.1.0,97386820,A,T,0,Training
+gnomAD v4.1.0,97387376,T,C,0,Training
+gnomAD v4.1.0,97387887,T,C,0,Training
+gnomAD v4.1.0,97388046,G,A,0,Training
+gnomAD v4.1.0,97388063,C,T,0,Training
+gnomAD v4.1.0,97388439,T,C,0,Training
+gnomAD v4.1.0,97388624,A,T,0,Training
+gnomAD v4.1.0,97388977,C,A,0,Training
+gnomAD v4.1.0,97389069,G,A,0,Training
+gnomAD v4.1.0,97389443,C,A,0,Training
+gnomAD v4.1.0,97389778,G,A,0,Training
+gnomAD v4.1.0,97389862,G,A,0,Training
+gnomAD v4.1.0,97390056,A,G,0,Training
+gnomAD v4.1.0,97386416,G,A,0,Training
+gnomAD v4.1.0,97392587,T,C,0,Training
+gnomAD v4.1.0,97393341,C,T,0,Training
+gnomAD v4.1.0,97397169,G,T,0,Training
+gnomAD v4.1.0,97397200,G,T,0,Training
+gnomAD v4.1.0,97397238,A,G,0,Training
+gnomAD v4.1.0,97369135,A,G,0,Training
+gnomAD v4.1.0,97397262,G,A,0,Training
+gnomAD v4.1.0,97397272,T,C,0,Training
+gnomAD v4.1.0,97397327,G,A,0,Training
+gnomAD v4.1.0,97397599,A,C,0,Training
+gnomAD v4.1.0,97397725,T,C,0,Training
+gnomAD v4.1.0,97398202,A,T,0,Training
+gnomAD v4.1.0,97398271,G,T,0,Training
+gnomAD v4.1.0,97398280,T,G,0,Training
+gnomAD v4.1.0,97398291,G,A,0,Training
+gnomAD v4.1.0,97398581,G,A,0,Training
+gnomAD v4.1.0,97396877,C,T,0,Training
+gnomAD v4.1.0,97393302,A,T,0,Training
+gnomAD v4.1.0,97396681,T,C,0,Training
+gnomAD v4.1.0,97396105,A,T,0,Training
+gnomAD v4.1.0,97393385,C,T,0,Training
+gnomAD v4.1.0,97393508,T,C,0,Training
+gnomAD v4.1.0,97393535,C,T,0,Training
+gnomAD v4.1.0,97393619,G,A,0,Training
+gnomAD v4.1.0,97393666,T,G,0,Training
+gnomAD v4.1.0,97393667,C,A,0,Training
+gnomAD v4.1.0,97393693,T,C,0,Training
+gnomAD v4.1.0,97393782,T,C,0,Training
+gnomAD v4.1.0,97393813,G,T,0,Training
+gnomAD v4.1.0,97394209,C,T,0,Training
+gnomAD v4.1.0,97394258,C,T,0,Training
+gnomAD v4.1.0,97394651,G,C,0,Training
+gnomAD v4.1.0,97394765,C,A,0,Training
+gnomAD v4.1.0,97395772,C,A,0,Training
+gnomAD v4.1.0,97395948,C,A,0,Training
+gnomAD v4.1.0,97396264,T,C,0,Training
+gnomAD v4.1.0,97386220,G,A,0,Training
+gnomAD v4.1.0,97397258,G,T,0,Training
+gnomAD v4.1.0,97385769,G,C,0,Training
+gnomAD v4.1.0,97374797,C,T,0,Training
+gnomAD v4.1.0,97376072,T,C,0,Training
+gnomAD v4.1.0,97376294,C,T,0,Training
+gnomAD v4.1.0,97376323,A,G,0,Training
+gnomAD v4.1.0,97376570,A,T,0,Training
+gnomAD v4.1.0,97376813,T,C,0,Training
+gnomAD v4.1.0,97376828,A,G,0,Training
+gnomAD v4.1.0,97376838,C,T,0,Training
+gnomAD v4.1.0,97376887,G,A,0,Training
+gnomAD v4.1.0,97376889,A,G,0,Training
+gnomAD v4.1.0,97376919,C,T,0,Training
+gnomAD v4.1.0,97377422,T,C,0,Training
+gnomAD v4.1.0,97377695,C,T,0,Training
+gnomAD v4.1.0,97377834,G,A,0,Training
+gnomAD v4.1.0,97378091,T,C,0,Training
+gnomAD v4.1.0,97374765,G,A,0,Training
+gnomAD v4.1.0,97378192,G,A,0,Training
+gnomAD v4.1.0,97374611,C,A,0,Training
+gnomAD v4.1.0,97373460,A,G,0,Training
+gnomAD v4.1.0,97386053,T,C,0,Training
+gnomAD v4.1.0,97369607,G,T,0,Training
+gnomAD v4.1.0,97369832,A,G,0,Training
+gnomAD v4.1.0,97370017,G,C,0,Training
+gnomAD v4.1.0,97370191,T,C,0,Training
+gnomAD v4.1.0,97370365,A,G,0,Training
+gnomAD v4.1.0,97370865,T,C,0,Training
+gnomAD v4.1.0,97372008,C,T,0,Training
+gnomAD v4.1.0,97372205,T,C,0,Training
+gnomAD v4.1.0,97372251,C,G,0,Training
+gnomAD v4.1.0,97372779,A,G,0,Training
+gnomAD v4.1.0,97372860,A,G,0,Training
+gnomAD v4.1.0,97373298,C,T,0,Training
+gnomAD v4.1.0,97373331,T,C,0,Training
+gnomAD v4.1.0,97373416,A,G,0,Training
+gnomAD v4.1.0,97373857,C,G,0,Training
+gnomAD v4.1.0,97378291,A,C,0,Training
+gnomAD v4.1.0,97374109,T,C,0,Training
+gnomAD v4.1.0,97378580,C,T,0,Training
+gnomAD v4.1.0,97383489,G,A,0,Training
+gnomAD v4.1.0,97383725,G,A,0,Training
+gnomAD v4.1.0,97383740,G,A,0,Training
+gnomAD v4.1.0,97383769,C,T,0,Training
+gnomAD v4.1.0,97383925,G,T,0,Training
+gnomAD v4.1.0,97384302,A,G,0,Training
+gnomAD v4.1.0,97384329,A,T,0,Training
+gnomAD v4.1.0,97384354,A,T,0,Training
+gnomAD v4.1.0,97384504,T,C,0,Training
+gnomAD v4.1.0,97385141,C,T,0,Training
+gnomAD v4.1.0,97385415,A,G,0,Training
+gnomAD v4.1.0,97385443,G,A,0,Training
+gnomAD v4.1.0,97385479,C,A,0,Training
+gnomAD v4.1.0,97378401,A,T,0,Training
+gnomAD v4.1.0,97385715,C,G,0,Training
+gnomAD v4.1.0,97383202,C,T,0,Training
+gnomAD v4.1.0,97383020,C,T,0,Training
+gnomAD v4.1.0,97384260,A,C,0,Training
+gnomAD v4.1.0,97382932,C,T,0,Training
+gnomAD v4.1.0,97379423,C,T,0,Training
+gnomAD v4.1.0,97379497,T,G,0,Training
+gnomAD v4.1.0,97379673,G,A,0,Training
+gnomAD v4.1.0,97379955,T,C,0,Training
+gnomAD v4.1.0,97380021,T,A,0,Training
+gnomAD v4.1.0,97380676,T,C,0,Training
+gnomAD v4.1.0,97380791,C,T,0,Training
+gnomAD v4.1.0,97380828,G,T,0,Training
+gnomAD v4.1.0,97380740,T,C,0,Training
+gnomAD v4.1.0,97380878,C,T,0,Training
+gnomAD v4.1.0,97381299,G,C,0,Training
+gnomAD v4.1.0,97381319,T,C,0,Training
+gnomAD v4.1.0,97381828,G,A,0,Training
+gnomAD v4.1.0,97382034,G,A,0,Training
+gnomAD v4.1.0,97382584,G,T,0,Training
+gnomAD v4.1.0,97380850,A,G,0,Training
+PMID:29327356,97573871,G,T,0.17,Training
+PMID:29327356,97515748,G,A,0.78,Training
+PMID:29327356,97193164,T,C,0.26,Training
+PMID:29327356,97305346,C,G,0,Training
+PMID:24648345,97079077,G,A,0,Training
+PMID:29327356,97306282,G,A,0.74,Training
+PMID:29327356,97450183,G,T,0.18,Training
+PMID:24648345,97306195,C,T,0.13,Training
+PMID: 29769267,97234991,G,T,0.52,Training
+PMID:24648345,97595107,A,G,0.2,Training
+PMID:24648345,97549726,G,C,0.08,Training
+PMID:29327356,97082431,C,A,0,Training
+PMID:24648345,97079005,C,T,0,Training
+PMID:29327356,97721648,C,G,0,Training
+PMID:29327356,97593273,C,T,0.12,Training
+PMID:29327356,97721599,T,A,0.48,Training
+PMID:29327356,97234964,G,T,0.43,Training
+PMID:29327356,97382436,C,T,0.51,Training
+PMID:29769267,97573799,C,G,0.56,Training
+PMID:24648345,97593343,C,A,0.05,Training
+PMID:24648345,97079139,T,C,0,Training
+PMID:29327356,97699486,A,T,0.13,Training
+PMID: 24648345,97573821,C,A,0,Training
+PMID:29327356,97193206,C,T,0.04,Training
+PMID:29327356,97373592,C,T,0.32,Training
+PMID:29327356,97450099,C,T,0,Training
+PMID:29327356,97828118,T,C,0.74,Training
+PMID:29327356,97306285,C,A,0,Training
+PMID:29327356,97549693,A,G,0,Training
+PMID:29327356,97691740,G,T,0,Training
+PMID:29327356,97699375,T,C,0,Training
+PMID:29327356,97920887,G,C,0,Training
+PMID:24648345,97382461,T,G,0.1,Training
+PMID:24648345,97549600,T,C,0.85,Training
+PMID:29327356,97699507,G,A,0,Training
+PMID:24648345,97721542,T,C,0.09,Training
+PMID:24648345,97305363,A,C,0.14,Training
+PMID:24648345,97595083,G,A,0.06,Training
+PMID: 24648345,97306296,T,G,0.25,Training
+PMID:24648345,97098616,C,A,0.97,Training
+PMID:29327356,97079056,C,T,0,Training
+PMID:29327356,97573827,A,G,0,Training
+PMID:29327356,97721651,C,A,0.15,Training
+PMID:29327356,97306281,C,T,0.13,Training
+PMID:24648345,97515784,C,A,0.03,Training
+PMID:24648345,97593379,C,T,0.06,Training
+PMID:29327356,97573762,T,G,0,Training
+PMID:24648345,97593238,T,C,0,Training
+PMID:29327356,97373580,A,G,0.95,Training
+PMID:24648345,97573805,C,T,0,Training
+PMID:24648345,97549735,G,A,0.18,Training
+PMID:24648345,97573918,C,A,0,Training
+PMID:29327356,97573870,C,T,0,Training
+PMID:24648345,97078993,C,G,0,Training
+PMID:24648345,97079076,A,C,0.06,Training
+PMID:29769267,97234874,T,C,0.5,Training
+PMID:24648345,97373598,C,T,0.97,Training
+PMID:24648345,97079133,T,A,0.22,Training
+PMID:29327356,97234994,C,A,0.84,Training
+PMID:24648345,97234958,G,T,0.25,Training
+PMID:29327356,97679103,A,G,0.9,Training
+PMID:24648345,97593292,G,C,0.23,Training
+PMID:29327356,97573792,C,G,0,Training
+PMID:24648345,97079071,C,A,0.99,Training
+PMID:29327356,97234860,C,T,0,Training
+PMID:29327356,97079120,G,T,0.99,Training
+PMID:29769267,97098577,T,C,0.37,Training
+PMID:29327356,97515821,C,G,1,Training
+PMID:24648345,97373629,C,A,0.08,Training
+PMID:24648345,97699533,C,T,0,Training
+PMID:24648345,97721650,T,C,0,Training
+PMID:29327356,97450156,C,T,0.47,Training
+PMID:24648345,97573785,A,C,0.53,Training
+PMID:29327356,97306215,A,G,0.35,Training
+PMID:24648345,97573839,A,T,0,Training
+PMID:24648345,97515923,C,T,0.09,Training
+PMID:29327356,97593276,C,T,0.02,Training
+PMID:29327356,97573819,A,G,0,Training
+PMID:29327356,97595124,G,T,0,Training
+PMID:24648345,97883368,G,C,0.05,Training
+"
+PMID: 29327356",97078987,G,T,0.2,Training
+PMID:29327356,97740423,A,G,0,Training
+PMID:24648345,97593289,G,A,1,Training
+PMID:29327356,97699542,G,T,0.05,Training
+PMID:24648345,97593322,C,T,0.83,Training
+PMID:24648345,97549681,G,T,0.11,Training
+PMID:24648345,97450189,C,T,0.84,Training
+PMID:24648345,97098599,G,A,0.01,Training
+PMID:24648345,97549565,C,T,0,Training
+PMID:24648345,97515889,G,C,0.09,Training
+PMID:24648345,97450168,A,G,0,Training
+PMID:29327356,97573970,T,C,0.12,Training
+PMID:29327356,97593226,G,A,0,Training
+PMID:29327356,97740453,C,A,0.66,Training
+PMID:24648345,97193109,T,C,0,Training
+PMID:24648345,97573919,G,A,0.05,Training
+PMID:24648345,97079121,T,C,0.94,Training
+PMID:29327356,97699510,G,C,0,Training
+PMID:29327356,97082394,A,T,0.99,Training
+PMID:24648345,97883352,C,T,0.07,Training
+PMID:29327356,97305348,G,A,0.88,Training
+PMID:29327356,97450063,T,C,0,Training
+PMID:29327356,97193087,T,C,0.26,Training
+PMID:24648345,97079106,G,A,0.27,Training
+PMID:29327356,97549637,C,T,0,Training
+PMID:29327356,97593369,G,A,0.09,Training
+PMID:24648345,97740400,C,T,0.1,Training
+PMID:29327356,97721526,T,C,0.77,Training
+PMID:24648345,97305372,G,A,0.08,Training
+PMID:29327356,97699463,T,C,0,Training
+PMID:29327356,97679173,C,T,0,Training
+PMID:29327356,97193092,G,T,0.16,Training
